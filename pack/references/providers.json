@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ecc",
+    "name": "ECC",
+    "purpose": "Développement, tests, sécurité et architecture",
+    "source": "https://github.com/affaan-m/ECC.git",
+    "selector": "ecc@ecc"
+  },
+  {
+    "id": "impeccable",
+    "name": "Impeccable",
+    "purpose": "Direction UI/UX et finition visuelle",
+    "mode": "npm",
+    "source": "https://impeccable.style/docs/"
+  },
+  {
+    "id": "taste-skill",
+    "name": "Taste Skill",
+    "purpose": "Qualité visuelle du frontend",
+    "source": "https://github.com/Leonxlnx/taste-skill.git",
+    "selector": "taste-skill@taste-skill"
+  },
+  {
+    "id": "brag",
+    "name": "Brag",
+    "purpose": "Présentation vidéo du projet",
+    "source": "https://github.com/latent-spaces/brag.git",
+    "selector": "brag@brag"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "purpose": "Maquettes et fichiers Figma",
+    "mode": "catalog",
+    "connection": true
+  },
+  {
+    "id": "codex-security",
+    "name": "Codex Security",
+    "purpose": "Audits et revue de sécurité",
+    "mode": "catalog"
+  },
+  {
+    "id": "app-69ef18c674308191a2f952431f91ea61",
+    "name": "Context7",
+    "purpose": "Documentation des frameworks",
+    "mode": "catalog",
+    "connection": true
+  },
+  {
+    "id": "app-6a314a73f8ac819195b0d55e36b9c609",
+    "name": "Firecrawl",
+    "purpose": "Recherche et lecture de pages",
+    "mode": "catalog",
+    "connection": true
+  },
+  {
+    "id": "computer-use",
+    "name": "Computer Use",
+    "purpose": "Applications Windows et Workbench",
+    "mode": "catalog",
+    "connection": true
+  },
+  {
+    "id": "egm",
+    "name": "Elephant-Goldfish Model (EGM)",
+    "purpose": "Relecture facultative des conceptions avec des agents à contexte neuf",
+    "source": "https://github.com/google/elephant-goldfish-model.git",
+    "selector": "egm@egm"
+  },
+  {
+    "id": "agent-reach",
+    "name": "Agent Reach",
+    "mode": "agent-reach",
+    "purpose": "Lecture et recherche de contenus web et vidéo, avec canaux facultatifs",
+    "source": "https://github.com/Panniantong/Agent-Reach",
+    "version": "1.6.1"
+  }
+]

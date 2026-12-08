@@ -1,0 +1,4 @@
+interface:
+  display_name: "Équipe Web sur deux PC"
+  short_description: "Répartir une mission entre deux PC ponctuellement"
+  default_prompt: "Utilise $deux-pc pour répartir cette mission entre mes deux PC avec un seul coordinateur."

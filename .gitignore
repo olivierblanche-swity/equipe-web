@@ -1,0 +1,10 @@
+/.codex/
+/AGENTS.md
+node_modules/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.pdb
+/work/
+*.log

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "machine": "VOTRE-PC",
+  "vaultRoot": "CHEMIN_ABSOLU_DU_COFFRE",
+  "profileReferences": { "phpMvc": "exemple" },
+  "entries": [
+    {
+      "id": "exemple",
+      "github": "votre-compte/votre-projet",
+      "local_roots": ["CHEMIN_ABSOLU_DU_PROJET"],
+      "coverage": "synthese",
+      "topics": {
+        "overview": ["01 - Projets/Mon projet.md"],
+        "architecture": ["01 - Projets/Mon projet.md"]
+      }
+    }
+  ]
+}

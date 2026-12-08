@@ -1,0 +1,2899 @@
+{
+  "schema": 1,
+  "observedOn": "2026-11-14",
+  "notice": "Inventaire de candidats, pas une preuve de disponibilité dans une session. Vérifier le catalogue exposé. Aucun chemin personnel ni bibliothèque externe copiés.",
+  "skills": [
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:brand-identity",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Collect a named organization's existing logo, color palette, fonts, and homepage messaging for a pitch deck, sales presentation, proposal, or other document. Use for requests such as making a slide match a company's webs"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:business-contact-research",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find published business email addresses, official contact pages, and contact information for companies, shops, and local services. Use when the user asks for sourced business contacts or outreach research, even without n"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:design",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "frontend",
+      "description": "Extract an existing website's visual system into an implementation-ready DESIGN.md with design tokens, layout, components and image references. Use for recreating a site's visual style, building a page to match a referen"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:enrich-lead",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Enrich one professional or a supplied lead list/CSV and return a sourced contact card or enriched table with name, current title, employer, location, professional profile URL and employment history. Use for a name and co"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:fantasy-sports",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Help fantasy players make start/sit, waiver, streaming, trade, draft and keeper decisions using current player news, usage, matchups and their league's scoring. Use for choosing between players, finding pickups, evaluati"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:find-leads",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Build a ranked list of professionals matching role, seniority, company size, location, technology or named target companies. Use for prospect lists, lead generation, decision-makers at target accounts, or experts and spe"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:firecrawl",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Use when a request needs external sources, current facts, listings, a supplied URL, papers, or library and API documentation. When using Firecrawl for the request, use firecrawl_search to find sources and firecrawl_scrap"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:firecrawl-deep-research",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Deep research with Firecrawl. Investigate questions needing multi-source synthesis and return a cited answer, report or table. Use for deep dives, cross-source comparisons, market and company investigations, and find-all"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:flights-and-hotels",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find flight fares and hotel prices and availability for given dates, such as the cheapest flights between two cities, one-way or round trip, nonstop options, and hotels with total prices, ratings and cancellation terms. "
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:get-started",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Get users started with Firecrawl by discovering the right tools, explaining their practical benefits, and delivering a useful first result in chat. Use for plugin onboarding, first-time setup, or getting started with a n"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:job-postings",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find current job postings on employer career pages and job boards. Use when the user asks who's hiring, seeks remote or local jobs, or wants openings matched to their role, skills, experience, or salary preferences."
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:local-businesses",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find restaurants, cafes, shops, clinics and other local businesses near a place, with address, phone, website, rating, reviews, opening hours and directions. Use for near-me and best-rated questions and for one place's h"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:markets-and-filings",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Get stock quotes, price history, earnings dates and estimates, dividends, and SEC filings such as 10-K, 10-Q and 8-K, with exact figures and source links. Use for a share price, how a stock moved over a period, earnings "
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:news-coverage",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find current news coverage of a topic, company, person or event for a given period, with dated, cited headlines and the articles themselves. Use for the latest news, what happened this week, news roundups and reading a l"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:prices-and-plans",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find and compare current prices for products and for plans and subscriptions to software, AI tools and services, with pricing tiers, fees, rates, tariffs and usage-based pricing such as per-seat, per-hour or per-token AP"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:property-listings",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Find apartments and houses for rent, homes for sale, recently sold homes and their sale prices, home value estimates, and office or warehouse space, with current listings filtered by rent or price, bedrooms, pets or move"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:read-docs",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "documentation",
+      "description": "Read current or version-specific official documentation for libraries, frameworks, SDKs and APIs instead of relying on memory, which may be outdated. Use for setup and configuration, code examples using a named library, "
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:seo-audit",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "documentation",
+      "description": "Inspect a website's titles, meta descriptions, headings, canonicals, structured data and internal links for on-page and technical SEO issues. Use for SEO audits, page-source checks, broken-link reviews or comparing pages"
+    },
+    {
+      "id": "app-6a314a73f8ac819195b0d55e36b9c609:video-transcripts",
+      "provider": "app-6a314a73f8ac819195b0d55e36b9c609",
+      "role": "coordinateur",
+      "description": "Get the transcript of a video or podcast episode from its page or a transcript source, and summarize, quote or search what was said, with timestamps or speakers when available. Use when the user shares or names a video, "
+    },
+    {
+      "id": "audit-rgpd-belgique",
+      "provider": "local",
+      "role": "coordinateur",
+      "description": "Auditer les sites web et leur code pour repérer les écarts au RGPD européen et aux règles belges de protection des données et de cookies. Utiliser pour un contrôle RGPD, confidentialité, formulaires ou traceurs, avec pre"
+    },
+    {
+      "id": "brag:brag",
+      "provider": "brag",
+      "role": "coordinateur",
+      "description": "Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says \"/brag\", \"let's brag about this\", \"make a launch video\", \"turn this into a video\", or wants to shar"
+    },
+    {
+      "id": "brag:brag-slim",
+      "provider": "brag",
+      "role": "coordinateur",
+      "description": "Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the model with the tools already on the machine. Use when"
+    },
+    {
+      "id": "codex-security:assess-patch-risk",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Assess an immutable patch artifact's program impact, regression risk, and auto-merge eligibility. Use for generated patch files, provider pull-request diffs, or commit ranges when reviewers need evidence about affected r"
+    },
+    {
+      "id": "codex-security:attack-path-analysis",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to trace a security finding from source to sink and calibrate severity. Do not use as the primary trigger for ful"
+    },
+    {
+      "id": "codex-security:deep-security-scan",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use when the user asks for a deep, exhaustive, multi-pass, or variance-reducing repository-wide or scoped-path Codex Security scan. Run repeated complete independent Standard scans with the Codex Security deep-scan tool,"
+    },
+    {
+      "id": "codex-security:define-security-policy",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Define, review, or update SECURITY.md guidance for a repository or component. Use when the user wants to clarify what Codex Security should review, what is out of scope, which security properties must hold, or whether ex"
+    },
+    {
+      "id": "codex-security:finding-discovery",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use when Codex is already in the finding-discovery phase of a security scan or the user explicitly asks to discover candidate security findings in a repository or code change. Do not use as the primary trigger for full P"
+    },
+    {
+      "id": "codex-security:fix-finding",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use only when the user explicitly asks to fix and verify a validated or plausible security vulnerability. Do not use for ordinary bug fixes, correctness or design review findings, general validation, or full PR, commit, "
+    },
+    {
+      "id": "codex-security:propose-security-hardening",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Develop evidence-backed structural and architectural security hardening proposals from vulnerability disclosures, supplied findings, incident or assessment documents, source code, or a completed Codex Security scan. Use "
+    },
+    {
+      "id": "codex-security:security-diff-scan",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Review a pull request, commit, branch diff, or working-tree patch for security vulnerabilities."
+    },
+    {
+      "id": "codex-security:security-scan",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use for a standard, single-pass security audit of an entire repository or a scoped path, package, folder, or submodule with no diff to review. This is the default repository scan. Do not use for PR, commit, branch, or wo"
+    },
+    {
+      "id": "codex-security:threat-model",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use when Codex is already in the threat-modeling phase of a security scan, the user explicitly invokes $threat-model, or the user explicitly asks to create, update, or persist a repository threat model. Do not use as the"
+    },
+    {
+      "id": "codex-security:track-findings",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Track validated Codex Security findings in Linear, Jira, GitHub issues, or draft GitHub security advisories. Supports issue batches, duplicate checks, and reviewed writes. Do not use for scans or fixes."
+    },
+    {
+      "id": "codex-security:triage-finding",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Triage supplied or imported security findings against a repository using its security policy and static code evidence. Accepts scanner reports, advisories, GitHub findings, and Jira or Linear tickets. Do not use for disc"
+    },
+    {
+      "id": "codex-security:validation",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use when Codex is already in the validation phase of a security scan or the user explicitly asks to determine whether one or more candidate security findings are valid. Do not use as the primary trigger for full PR, comm"
+    },
+    {
+      "id": "codex-security:verify-fix",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing fixes, reviewing ordinary code changes, or running tests. Do"
+    },
+    {
+      "id": "codex-security:vulnerability-writeup",
+      "provider": "codex-security",
+      "role": "relecteur",
+      "description": "Turn vulnerability notes, disclosure reports, PoCs, source code, or Codex Security findings into self-contained, sceptically validated, natural-sounding vulnerability reports. Use for one vulnerability or a disclosure ca"
+    },
+    {
+      "id": "computer-use:computer-use",
+      "provider": "computer-use",
+      "role": "coordinateur",
+      "description": "Control Windows apps from ChatGPT"
+    },
+    {
+      "id": "documents-legaux-belgique",
+      "provider": "local",
+      "role": "documentation",
+      "description": "Rédiger ou mettre à jour en français les politiques de confidentialité et cookies, mentions légales, CGU et CGV de sites web pour un opérateur belge, à partir des pratiques réelles et des sources européennes et belges ac"
+    },
+    {
+      "id": "documents:documents",
+      "provider": "documents",
+      "role": "documentation",
+      "description": "Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py` to generate page PNGs (and optional PD"
+    },
+    {
+      "id": "ecc:accessibility",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader su"
+    },
+    {
+      "id": "ecc:agent-architecture-audit",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipline failures, hidden repair loops, and rendering corruption. Produces severity-r"
+    },
+    {
+      "id": "ecc:agent-eval",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics. Use when choosing between coding agents, or when a change to an agent setup "
+    },
+    {
+      "id": "ecc:agent-harness-construction",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates. Use when defining or revising an agent's tool set, action space, or observation format."
+    },
+    {
+      "id": "ecc:agent-introspection-debugging",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails and you need a reproducible diagnosis instead of a retry."
+    },
+    {
+      "id": "ecc:agent-payment-x402",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Base through agentwallet-sdk, X Layer through OKX Payments / OKX Agent Payments Protocol, and Solana p"
+    },
+    {
+      "id": "ecc:agent-runtime-gateway-smoke-test",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connection."
+    },
+    {
+      "id": "ecc:agent-security-hardening",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Security hardening guidance for AI agent frameworks that process untrusted content, invoke tools, write workspace files, manage runtime identifiers, or handle credentials. Use when building or reviewing an agent runtime,"
+    },
+    {
+      "id": "ecc:agent-self-evaluation",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conciseness — with concrete evidence per criterion. Produces a structured 1-5 scoreca"
+    },
+    {
+      "id": "ecc:agent-sort",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel repo-aware review passes. Use when ECC should be trimmed to"
+    },
+    {
+      "id": "ecc:agentic-engineering",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when planning or executing engineering work that agents will carry out end to end."
+    },
+    {
+      "id": "ecc:agentic-os",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash commands, file-based memory, scheduled automation, and state management without external databases. Use "
+    },
+    {
+      "id": "ecc:ai-first-engineering",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setting team process, review gates, or ownership rules for a codebase largely written by agents."
+    },
+    {
+      "id": "ecc:ai-regression-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch AI blind spots where the same model writes and revie"
+    },
+    {
+      "id": "ecc:android-clean-architecture",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. Use when structuring modules, layers, or data flow in an An"
+    },
+    {
+      "id": "ecc:angular-developer",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signals, linkedSignal, resource), forms, dependency injection, rou"
+    },
+    {
+      "id": "ecc:api-connector-builder",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integration without inventing a second architecture."
+    },
+    {
+      "id": "ecc:api-design",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names,"
+    },
+    {
+      "id": "ecc:architecture-decision-records",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README. Use when the user says 'record this decision' or 'ADR this', chooses b"
+    },
+    {
+      "id": "ecc:article-writing",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content long"
+    },
+    {
+      "id": "ecc:automation-audit-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant, or missing before fixing anythi"
+    },
+    {
+      "id": "ecc:autonomous-agent-harness",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use, and task queuing. Replaces standalone agent frameworks (Hermes, AutoGPT) by leveraging Claude Code's "
+    },
+    {
+      "id": "ecc:autonomous-loops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems. Retained for compatibility only: when new autonomous loop guidance is needed, use cont"
+    },
+    {
+      "id": "ecc:backend-patterns",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when building or reviewing Node.js, Express, or Next.js API routes and th"
+    },
+    {
+      "id": "ecc:benchmark",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in gi"
+    },
+    {
+      "id": "ecc:benchmark-methodology",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client tension) with "
+    },
+    {
+      "id": "ecc:benchmark-optimization-loop",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Convert 'make it faster' requests into a bounded measured optimization loop — baseline first, generate one-hypothesis variants, benchmark each against a correctness gate, and promote the fastest safe variant with reprodu"
+    },
+    {
+      "id": "ecc:bengali-nlp",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI applications."
+    },
+    {
+      "id": "ecc:blender-motion-state-inspection",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Use this skill when inspecting Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough."
+    },
+    {
+      "id": "ecc:blueprint",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects: one-PR-sized steps with self-contained context briefs, dependency graph with parallel-step detection, a"
+    },
+    {
+      "id": "ecc:brand-discovery",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension) using laddering, 5 Whys, and projective techniques, per"
+    },
+    {
+      "id": "ecc:brand-voice",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency wi"
+    },
+    {
+      "id": "ecc:brownfield-retrospective",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct past decisions, produce a four-axis gap register (thinking, coding practice, missing features, technology "
+    },
+    {
+      "id": "ecc:browser-qa",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks, form and auth-flow interaction tests, screenshot visua"
+    },
+    {
+      "id": "ecc:bun-runtime",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support."
+    },
+    {
+      "id": "ecc:canary-watch",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use this skill to monitor and verify a deployed URL after releases — checks HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or dependency upgrades. Smoke / c"
+    },
+    {
+      "id": "ecc:carrier-relationship-management",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carrier scorecards, allocation, and renewals. Use when onboardin"
+    },
+    {
+      "id": "ecc:change-impact",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": ">-"
+    },
+    {
+      "id": "ecc:cisco-ios-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. Use when reading, writing, or reviewing Cisco IOS / IOS-XE "
+    },
+    {
+      "id": "ecc:ck",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v2 migrate, plus a SessionStart hook that injects a compact p"
+    },
+    {
+      "id": "ecc:claude-devfleet",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across "
+    },
+    {
+      "id": "ecc:click-path-audit",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produce wrong final state, or leave the UI in an inconsistent sta"
+    },
+    {
+      "id": "ecc:clickhouse-io",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. Use when writing ClickHouse schemas or queries, or when an analytical query is t"
+    },
+    {
+      "id": "ecc:code-tour",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this work"
+    },
+    {
+      "id": "ecc:codebase-onboarding",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md. Use when joining a new project or setting up Claude Code for the fi"
+    },
+    {
+      "id": "ecc:codehealth-mcp",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quality, refactoring, checking if AI changes degraded a file, or "
+    },
+    {
+      "id": "ecc:coding-standards",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. Use when reviewing code quality or naming"
+    },
+    {
+      "id": "ecc:competitive-platform-analysis",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources "
+    },
+    {
+      "id": "ecc:competitive-report-structure",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competitor tiers, benchmarking matrix, white-space analysis, strategic recommendations, a"
+    },
+    {
+      "id": "ecc:compose-multiplatform-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI. Use when building Compose or Jetpack Compose UI, state, navigation, or t"
+    },
+    {
+      "id": "ecc:config-gc",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Garbage collection for your Claude Code configuration. Periodically scans ~/.claude (skills, memory, hooks, permissions, MCP servers, caches) for redundant, stale, orphaned, or low-value items, then walks the user throug"
+    },
+    {
+      "id": "ecc:configure-ecc",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Run the conversational ECC setup wizard inside the current harness: inventory the install, collect scope (user/project/local) and hook mode (off/minimal/standard/strict) in Claude Code, use Codex's native plugin lifecycl"
+    },
+    {
+      "id": "ecc:connections-optimizer",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists"
+    },
+    {
+      "id": "ecc:content-engine",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asse"
+    },
+    {
+      "id": "ecc:content-hash-cache-pattern",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. Use when repeated file processing is slow and results should be cached and invali"
+    },
+    {
+      "id": "ecc:context-and-decisions",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": ">-"
+    },
+    {
+      "id": "ecc:context-budget",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bounded static component audit only when explicitly requested. Use for context-budget requests about remaining ca"
+    },
+    {
+      "id": "ecc:continuous-agent-loop",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an agent loop that must self-check, gate on evals, and recover from failures."
+    },
+    {
+      "id": "ecc:continuous-learning",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, hook-reliable learning. Do not invoke v1: when continuous learning, session lear"
+    },
+    {
+      "id": "ecc:continuous-learning-v2",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project"
+    },
+    {
+      "id": "ecc:contract-first",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buffers, or JSON Schema), with generated consumer types and contract-verified integ"
+    },
+    {
+      "id": "ecc:conventional-commit-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. Use before committing, or when the user asks to write, fix, or review a commit message."
+    },
+    {
+      "id": "ecc:cost-aware-llm-pipeline",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when LLM spend needs to come down, or when routing tasks across model tiers and budge"
+    },
+    {
+      "id": "ecc:cost-tracking",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when the user asks about costs, spending, usage, tokens, budgets, or cost breakdowns by model, session, or "
+    },
+    {
+      "id": "ecc:council",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
+    },
+    {
+      "id": "ecc:council-multi-model",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Add one optional external Codex critique after the existing council has produced a decision draft. Use when an ambiguous, high-consequence decision would benefit from a separate model invocation's attempt to break the sy"
+    },
+    {
+      "id": "ecc:counterparty-channel-discipline",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels with external counterparties. Use when an agent joins group chats, shared channel"
+    },
+    {
+      "id": "ecc:cpp-coding-standards",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices."
+    },
+    {
+      "id": "ecc:cpp-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers."
+    },
+    {
+      "id": "ecc:crosspost",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute"
+    },
+    {
+      "id": "ecc:csharp-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices. Use when writing or reviewing xUnit tests, mocks, or integration tests in a C# / .NET project."
+    },
+    {
+      "id": "ecc:customer-billing-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe. Use when the user needs to help a customer, inspect s"
+    },
+    {
+      "id": "ecc:customs-trade-compliance",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA qualification and duty optimization (USMCA, RCEP, FTZs, draw"
+    },
+    {
+      "id": "ecc:dart-flutter-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC, Riverpod, Provider), GoRouter navigation with auth guards, Di"
+    },
+    {
+      "id": "ecc:data-scraper-agent",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Not"
+    },
+    {
+      "id": "ecc:data-throughput-accelerator",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true bottleneck, benchmarking variants, and codifying the"
+    },
+    {
+      "id": "ecc:database-migrations",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely,"
+    },
+    {
+      "id": "ecc:deep-research",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels. Use whe"
+    },
+    {
+      "id": "ecc:deepseek-harness-setup",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Install and operate Everything Claude Code (ECC) on the DeepSeek Harness (DSH): native skill roots (~/.dsh/skills, .agents/skills), the @deepseek-ai/dsh-hooks-claude-code bridge for command hooks, bare-insert patch mount"
+    },
+    {
+      "id": "ecc:defi-amm-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attacks, oracle manipulation, slippage, admin controls, and integer math. Use when au"
+    },
+    {
+      "id": "ecc:delivery-gate",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text heuristics), stale learning logs (filesystem mtime), and low disk space. Complements self-audit by mec"
+    },
+    {
+      "id": "ecc:deployment-patterns",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use when setting up CI/CD, containerizing an app, or c"
+    },
+    {
+      "id": "ecc:design-system",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json and CSS custom properties with DESIGN.md rationale and"
+    },
+    {
+      "id": "ecc:dev-team",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond to the same problem together in one session. Use when designing a feature, reviewing a proposal, or onbo"
+    },
+    {
+      "id": "ecc:django-celery",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app"
+    },
+    {
+      "id": "ecc:django-patterns",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. Use when building or reviewing Django apps, DRF APIs, ORM queries, or caching."
+    },
+    {
+      "id": "ecc:django-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations. Use when reviewing Django authentication, authorization, inp"
+    },
+    {
+      "id": "ecc:django-tdd",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs. Use when writing Django or DRF tests with pytest-django, or driving a Django feature "
+    },
+    {
+      "id": "ecc:django-verification",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings and logging review, and diff review — prod"
+    },
+    {
+      "id": "ecc:dmux-workflows",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel"
+    },
+    {
+      "id": "ecc:docker-patterns",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when creating or reviewing Dockerfiles and Compose"
+    },
+    {
+      "id": "ecc:docs-governance",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and evidence references. Use when a user asks for documentation g"
+    },
+    {
+      "id": "ecc:documentation-lookup",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma)."
+    },
+    {
+      "id": "ecc:dotnet-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when writing or reviewing C# / .NET code — DI, async, or general"
+    },
+    {
+      "id": "ecc:dynamic-workflow-mode",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adaptive agent harnesses. Use when building a task-local harness, adding eval gates, or extracting a reusa"
+    },
+    {
+      "id": "ecc:e2e-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwright tests, structuring page objects, or fixing flaky E2E runs "
+    },
+    {
+      "id": "ecc:ecc-conventions",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
+    },
+    {
+      "id": "ecc:ecc-council",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
+    },
+    {
+      "id": "ecc:ecc-guide",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory. Use when the user asks what ECC includes, how to install or reset it, "
+    },
+    {
+      "id": "ecc:ecc-recipes",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read live from the commands directory. Advisory only — never executes. Use when asked"
+    },
+    {
+      "id": "ecc:ecc-tools-cost-audit",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or GitHub App cost spikes in the ECC Tools repo."
+    },
+    {
+      "id": "ecc:email-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in S"
+    },
+    {
+      "id": "ecc:energy-procurement",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigation, supplier RFPs, fixed/index/block-and-index hedging, renewable PPA and REC eva"
+    },
+    {
+      "id": "ecc:enterprise-agent-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safety scopes and kill switches, and rollout/rol"
+    },
+    {
+      "id": "ecc:error-handling",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, circuit breakers, and user-facing error messages. Use when designing error types, retries, circuit bre"
+    },
+    {
+      "id": "ecc:esign-field-placement",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using a fixed signature page, numeric Location panel coordinates instead of drag, and "
+    },
+    {
+      "id": "ecc:eval-harness",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. "
+    },
+    {
+      "id": "ecc:evm-token-decimals",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-token precision drift, and safe normalization for bots, dashboards, and DeFi tools. Use when handling to"
+    },
+    {
+      "id": "ecc:exa-search",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine."
+    },
+    {
+      "id": "ecc:fal-ai-media",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the "
+    },
+    {
+      "id": "ecc:fastapi-patterns",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service layers, and testing with httpx and pytest. Use when build"
+    },
+    {
+      "id": "ecc:finance-billing-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison, duplicate-charge diagnosis, or code-backed billing reality i"
+    },
+    {
+      "id": "ecc:flox-environments",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager. Use when setting up project toolchains, installing system-level dependencies (compilers, "
+    },
+    {
+      "id": "ecc:flutter-dart-code-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX, Signals), Dart idioms, performance, accessibility, security, and clean "
+    },
+    {
+      "id": "ecc:foundation-models-on-device",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+. Use when adding on-device LLM features with Apple FoundationModels"
+    },
+    {
+      "id": "ecc:frontend-a11y",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support. Use when building or reviewing forms, modals, dropdowns, too"
+    },
+    {
+      "id": "ecc:frontend-design-direction",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-"
+    },
+    {
+      "id": "ecc:frontend-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components, state, or render performance."
+    },
+    {
+      "id": "ecc:frontend-slides",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-"
+    },
+    {
+      "id": "ecc:fsharp-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices. Use when writing F# tests with xUnit, FsUnit, Unquote, or FsCheck."
+    },
+    {
+      "id": "ecc:gan-style-harness",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously. Based on Anthropic's March 2026 harness design paper. Use when a feature should be built autonomously through generator "
+    },
+    {
+      "id": "ecc:gateguard",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "PreToolUse fact-forcing gate that denies the first Edit/Write/Bash (including MultiEdit and NotebookEdit) attempt until the agent presents concrete facts (importers, data schemas, verbatim user instruction), then allows "
+    },
+    {
+      "id": "ecc:generating-python-installer",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis, and Inno Setup packaging to ship the smallest, fastest installers. Use when a Python app must ship "
+    },
+    {
+      "id": "ecc:git-workflow",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before merging, merge vs rebase, conflict resolution, and collaborative development best"
+    },
+    {
+      "id": "ecc:github-ops",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the gh CLI. Use when the user wants to manage GitHub issues, PRs,"
+    },
+    {
+      "id": "ecc:golang-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications. Use when writing or reviewing Go code and idiomatic structure or conventions are in question."
+    },
+    {
+      "id": "ecc:golang-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices. Use when writing Go tests — table-driven cases, subtests, benchmark"
+    },
+    {
+      "id": "ecc:google-workspace-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace asse"
+    },
+    {
+      "id": "ecc:growth-log",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event narration, with a 4-8 sentence template and merge-dupl"
+    },
+    {
+      "id": "ecc:healthcare-cdss-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classification, and integration into EMR workflows. Use when build"
+    },
+    {
+      "id": "ecc:healthcare-emr-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision support integration, and accessibility-first UI for medical data entry. Use when "
+    },
+    {
+      "id": "ecc:healthcare-eval-harness",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PHI exposure, clinical workflow integrity, and integration compliance. Blocks deployments on safety failu"
+    },
+    {
+      "id": "ecc:healthcare-phi-compliance",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, tamper-proof audit trails, schema tagging, and common leak vectors such as logs, "
+    },
+    {
+      "id": "ecc:hermes-imports",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow for public ECC reuse without leaking private workspace state, credentials, or local-only "
+    },
+    {
+      "id": "ecc:hexagonal-architecture",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestration across TypeScript, Java, Kotlin, and Go services. Use when introducing or r"
+    },
+    {
+      "id": "ecc:hipaa-compliance",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "HIPAA-specific entrypoint for healthcare privacy and security work. Use when a task is explicitly framed around HIPAA, PHI handling, covered entities, BAAs, breach posture, or US healthcare compliance requirements."
+    },
+    {
+      "id": "ecc:homelab-network-readiness",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes — splitting a flat network into trust"
+    },
+    {
+      "id": "ecc:homelab-network-setup",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network — gateway"
+    },
+    {
+      "id": "ecc:homelab-pihole-dns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole — installi"
+    },
+    {
+      "id": "ecc:homelab-vlan-segmentation",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and wireless SSID mapping. Use when splitting a"
+    },
+    {
+      "id": "ecc:homelab-wireguard-vpn",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. Use when setting up WireGuard for remote access "
+    },
+    {
+      "id": "ecc:hookify-rules",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block messages to the agent. Use when creating a hookify rule, "
+    },
+    {
+      "id": "ecc:i18n-sync",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source copy, or reviewing missing and stale transla"
+    },
+    {
+      "id": "ecc:inherit-legacy-style",
+      "provider": "ecc",
+      "role": "architecte",
+      "description": "Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a time, and writing an enforceable .ai-style-rules.md (Golden Files, naming rules,"
+    },
+    {
+      "id": "ecc:intent-driven-development",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation. Use when a user asks to clarify a feature, define acceptance criteria, de-risk"
+    },
+    {
+      "id": "ecc:inventory-demand-planning",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotional lift and post-promo dip estimation, and"
+    },
+    {
+      "id": "ecc:investor-materials",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, miles"
+    },
+    {
+      "id": "ecc:investor-outreach",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, perso"
+    },
+    {
+      "id": "ecc:ios-icon-gen",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API (275k+ open source icons from 200+ collections). Use when generating icons, creating icon assets, addin"
+    },
+    {
+      "id": "ecc:issue-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report against the current codebase, searches for duplicates and prior fixes, scores completeness, assigns severity, "
+    },
+    {
+      "id": "ecc:iterative-retrieval",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks the context it needs and retrieval must be refined across passes."
+    },
+    {
+      "id": "ecc:ito-baskets",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supplied research or a watchlist, build a source-grounded market brief, or draft a non-executable planni"
+    },
+    {
+      "id": "ecc:ito-compute",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run explicitly gated node qualification through the separately installed canonical C"
+    },
+    {
+      "id": "ecc:ito-inference",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed serving manifest. Use after ito-compute has booked GPU node"
+    },
+    {
+      "id": "ecc:ito-training",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed training manifest. Use after ito-compute has booked GPU nodes"
+    },
+    {
+      "id": "ecc:java-coding-standards",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reactive patterns, and project layout. Automatically applies framework-specific conven"
+    },
+    {
+      "id": "ecc:jira-integration",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use this skill when retrieving Jira tickets, analyzing requirements, updating ticket status, adding comments, or transitioning issues. Provides Jira API patterns via MCP or direct REST calls."
+    },
+    {
+      "id": "ecc:jpa-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot. Use when designing JPA entities or relationships, or when a Hibernate"
+    },
+    {
+      "id": "ecc:knowledge-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos). Use when the user wants to save, organize, sync, deduplicate, or search across"
+    },
+    {
+      "id": "ecc:kotlin-coroutines-flows",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing. Use when writing coroutines or Flow code on Android or KMP, or debugging cancellat"
+    },
+    {
+      "id": "ecc:kotlin-exposed-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern. Use when working with the Exposed ORM — DSL or DAO queries, transac"
+    },
+    {
+      "id": "ecc:kotlin-ktor-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. Use when building a Ktor server — routing, plugins, auth, DI, serialization, o"
+    },
+    {
+      "id": "ecc:kotlin-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders. Use when writing or reviewing Kotlin code an"
+    },
+    {
+      "id": "ecc:kotlin-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices. Use when writing Kotlin tests with Kotest or MockK, or t"
+    },
+    {
+      "id": "ecc:kubernetes-patterns",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debu"
+    },
+    {
+      "id": "ecc:laravel-patterns",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps. Use when building or reviewing Laravel apps — controllers, Eloquent, servi"
+    },
+    {
+      "id": "ecc:laravel-plugin-discovery",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package health, or assess Laravel/PHP compatibility."
+    },
+    {
+      "id": "ecc:laravel-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API"
+    },
+    {
+      "id": "ecc:laravel-tdd",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage. Use when writing Laravel tests with PHPUnit or Pest, or driving a Laravel feature test-fi"
+    },
+    {
+      "id": "ecc:laravel-verification",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying a Laravel project before merge or deploy — lint, static anal"
+    },
+    {
+      "id": "ecc:latency-critical-systems",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches — by tracking p50/p95/p99 latency, freshness age, and queue depth, mapping "
+    },
+    {
+      "id": "ecc:lead-intelligence",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach "
+    },
+    {
+      "id": "ecc:liquid-glass-design",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit. Use when building iOS 26 Liquid Glass UI in SwiftUI, UIKit, or WidgetKit."
+    },
+    {
+      "id": "ecc:living-docs-governance",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, status, and history roles, then wiring the active agent harness to those canonical sources. Use in the ma"
+    },
+    {
+      "id": "ecc:llm-trading-agent-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simulation, circuit breakers, MEV protection, and key handling. Use when an autonomous"
+    },
+    {
+      "id": "ecc:logistics-exception-management",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific behaviors by mode, claims procedures, and eat-the-cost vs f"
+    },
+    {
+      "id": "ecc:loop-design-check",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion. Covers machine-decidable goals, loop types, plan/build/judge skeletons, "
+    },
+    {
+      "id": "ecc:mailtrap-email-integration",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication. Use when implementing email-sending features, debugging deli"
+    },
+    {
+      "id": "ecc:make-interfaces-feel-better",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing, typography, borders, shadows, motion, hit areas, icons, text wrapping, and interaction states."
+    },
+    {
+      "id": "ecc:manim-video",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather t"
+    },
+    {
+      "id": "ecc:market-research",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fun"
+    },
+    {
+      "id": "ecc:marketing-campaign",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy, short-form video scripts, and content cal"
+    },
+    {
+      "id": "ecc:master-agreement-generator",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the executed agreement's notice authority. Use when you need re"
+    },
+    {
+      "id": "ecc:mcp-dependency-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers. Use when reviewing .mcp.json, Cursor, VS Code, Claude, Windsurf, or other repo-scoped MC"
+    },
+    {
+      "id": "ecc:mcp-server-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, re"
+    },
+    {
+      "id": "ecc:messages-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked."
+    },
+    {
+      "id": "ecc:ml-adoption-playbook",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codebases. Covers problem framing, data readiness, architectural decoupling, and baseline model integratio"
+    },
+    {
+      "id": "ecc:mle-workflow",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off not"
+    },
+    {
+      "id": "ecc:module-governance",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": ">-"
+    },
+    {
+      "id": "ecc:module-regression",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": ">-"
+    },
+    {
+      "id": "ecc:motion-advanced",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundatio"
+    },
+    {
+      "id": "ecc:motion-foundations",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer — all other motion skills depend on this. Use when s"
+    },
+    {
+      "id": "ecc:motion-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs. Use when animating a specif"
+    },
+    {
+      "id": "ecc:mybatis-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, transactions, batching, pagination, and query performance. Use when building or reviewing Java persistenc"
+    },
+    {
+      "id": "ecc:mysql-patterns",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. Use when designing MySQL or MariaDB schemas and indexes, or when a query, transaction, or replica"
+    },
+    {
+      "id": "ecc:nanoclaw-repl",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and slash commands for model switching, skill loading, session branching, cross-session search, history comp"
+    },
+    {
+      "id": "ecc:nasiko-control-plane",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version with dry-run preview, and ownership-checked uninstall, under explicit telemetry an"
+    },
+    {
+      "id": "ecc:nestjs-patterns",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. Use when building or reviewing a NestJS backend — modules, provide"
+    },
+    {
+      "id": "ecc:netmiko-ssh-automation",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling. Use when automating network device access with Python Ne"
+    },
+    {
+      "id": "ecc:network-bgp-diagnostics",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection. Use when a BGP neighbor is down, routes are missing, or prefix policy and"
+    },
+    {
+      "id": "ecc:network-config-validation",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a"
+    },
+    {
+      "id": "ecc:network-interface-health",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use when an interface shows errors, drops, CRCs, flapping, or a dup"
+    },
+    {
+      "id": "ecc:nextjs-turbopack",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts to proxy.ts filename change. Use when developing or d"
+    },
+    {
+      "id": "ecc:nodejs-keccak256",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selectors, signatures, storage slots, and address derivation. Use when hashing for Et"
+    },
+    {
+      "id": "ecc:nutrient-document-processing",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images. Use when converting, OCRing, extracting from, redacting, signing, or filli"
+    },
+    {
+      "id": "ecc:nuxt4-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building or reviewing a Nuxt 4 app, or debugging hydration mismatches "
+    },
+    {
+      "id": "ecc:openclaw-persona-forge",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像图片。 当用户需要创建、设计或定制 OpenClaw 龙虾灵魂时使用。 不适用于：微调已有 SOUL.md、非 OpenClaw 平台的角色设计、纯工具型无性格 Agent。 触发词：龙虾灵魂、虾魂、Ope"
+    },
+    {
+      "id": "ecc:opensource-pipeline",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, sanitizer, packager). Triggers: '/opensource', 'open source this', 'make this public', 'prepare for ope"
+    },
+    {
+      "id": "ecc:operator-approval-loop",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable delivery claims and receipts, and a pre-draft baseline gate. Use when an agent dr"
+    },
+    {
+      "id": "ecc:orch-add-feature",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by delegating each phase to the matching ECC agent. Use when adding a capability that does not exist ye"
+    },
+    {
+      "id": "ecc:orch-build-mvp",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generator-evaluator build loop with review and gat"
+    },
+    {
+      "id": "ecc:orch-change-feature",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and gated commit. Use when behavior is not broken but should be di"
+    },
+    {
+      "id": "ecc:orch-fix-defect",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to the matching ECC agent. Use when existing behavior is broken or wrong."
+    },
+    {
+      "id": "ecc:orch-pipeline",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two human gates (plan approval, commit confirmation) that orch-"
+    },
+    {
+      "id": "ecc:orch-refine-code",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit. Use when the structure should improve but behavior must not change."
+    },
+    {
+      "id": "ecc:osint-investigation",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and testing explanations across sources. Use for multi-step CTF challenges, image/video geolocation, event reco"
+    },
+    {
+      "id": "ecc:parallel-execution-optimizer",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks, write surfaces isolated by file, worktree, branch, or service, and a final verification table. Use whe"
+    },
+    {
+      "id": "ecc:perl-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use when writing or reviewing modern Perl 5.36+ code."
+    },
+    {
+      "id": "ecc:perl-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic security policies. Use when reviewing Perl input handling"
+    },
+    {
+      "id": "ecc:perl-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology. Use when writing Perl tests with Test2::V0 or Test::More, or measuring coverage."
+    },
+    {
+      "id": "ecc:plan-canvas",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Use when presenting a plan for review, or when feedback like \""
+    },
+    {
+      "id": "ecc:plan-orchestrate",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and scope in the command's own documented argument form. Genera"
+    },
+    {
+      "id": "ecc:plankton-code-quality",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use when setting up write-time formatting, linting, or auto-fix hooks on file edits."
+    },
+    {
+      "id": "ecc:postgres-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when designing PostgreSQL schemas, indexes, or RLS policies, or when a query is too slow."
+    },
+    {
+      "id": "ecc:prediction-market-oracle-research",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence. Use for source-grounded analysis of market-implied probabilities, caveats, and integrat"
+    },
+    {
+      "id": "ecc:prediction-market-risk-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue auth, user portfolio data, API keys, or trade"
+    },
+    {
+      "id": "ecc:prisma-patterns",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $transaction timeouts, migrate dev resetting the "
+    },
+    {
+      "id": "ecc:product-capability",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before multi-service work starts. Use whe"
+    },
+    {
+      "id": "ecc:product-lens",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user"
+    },
+    {
+      "id": "ecc:production-audit",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and \"what breaks in prod?\" questions without sending repo data to an external audit service. Use when auditing production"
+    },
+    {
+      "id": "ecc:production-scheduling",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years exper"
+    },
+    {
+      "id": "ecc:project-flow-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains the internal execution layer. Use when the user wants backl"
+    },
+    {
+      "id": "ecc:project-guidelines-example",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Project-specific skill template covering architecture, patterns, testing, and deployment guidance."
+    },
+    {
+      "id": "ecc:prompt-caching-strategy",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": ">-"
+    },
+    {
+      "id": "ecc:prompt-optimizer",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale — advisory only, never executes the task. Use wh"
+    },
+    {
+      "id": "ecc:python-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. Use when writing or reviewing Python code and idiomatic structure, typing, or PEP 8 i"
+    },
+    {
+      "id": "ecc:python-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures, mocks, parametrization, or coverage."
+    },
+    {
+      "id": "ecc:pytorch-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading. Use when writing or reviewing PyTorch training loops, model ar"
+    },
+    {
+      "id": "ecc:quality-nonconformance",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition, 5-Why/Ishikawa/fault-tree/8D root cause analysis, CAPA systems, SPC interpre"
+    },
+    {
+      "id": "ecc:quarkus-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panache, and async processing. Use for Java Quarkus backend work with event-driven architectures. Use whe"
+    },
+    {
+      "id": "ecc:quarkus-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and custom validators, parameterized Panache queries, BCrypt password hashing, CORS a"
+    },
+    {
+      "id": "ecc:quarkus-tdd",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo. Use when adding features, fixing bugs, or refactoring event-driven services."
+    },
+    {
+      "id": "ecc:quarkus-verification",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and container security scans, GraalVM native compilation, health checks, and config"
+    },
+    {
+      "id": "ecc:rails-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with service objects, form objects, query objects, idiomatic ActiveRecord, background jobs, ViewComponent, H"
+    },
+    {
+      "id": "ecc:ralphinho-rfc-pipeline",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run research, plan, implement, test, and review per unit, then merge through a queue with re-based branche"
+    },
+    {
+      "id": "ecc:react-native-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists, NativeWind/StyleSheet styling, native APIs, and secure st"
+    },
+    {
+      "id": "ecc:react-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management decision trees, and accessibility-first composition. Use whe"
+    },
+    {
+      "id": "ecc:react-performance",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills). Organizes 70+ rules across 8 priority categories — waterfalls, bun"
+    },
+    {
+      "id": "ecc:react-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between component tests and Playwright/Cypress end-to-end runs. Use w"
+    },
+    {
+      "id": "ecc:recsys-pipeline-architect",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-sourced For You algorithm. Use this skill whenever t"
+    },
+    {
+      "id": "ecc:recursive-decision-ledger",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Run repeated rollouts (\"Prime Gauss\" style recursive prompting) while keeping an append-only decision ledger of trials, marks, coherence checks, and promotion gates, so recursive confidence never auto-approves live tradi"
+    },
+    {
+      "id": "ecc:redis-patterns",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications. Use when adding caching, a distributed lock, rate limiting, or pub/sub "
+    },
+    {
+      "id": "ecc:regex-vs-llm-structured-text",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply, a confidence scorer flags low-confidence items, and "
+    },
+    {
+      "id": "ecc:remotion-video-creation",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio,"
+    },
+    {
+      "id": "ecc:repo-scan",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must be installed before running its cross-stack source-code asset audit; this ECC pointer does not perfor"
+    },
+    {
+      "id": "ecc:research-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current public evidence and any supplied local context."
+    },
+    {
+      "id": "ecc:returns-reverse-logistics",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. Informed by returns operations managers with 15+ years expe"
+    },
+    {
+      "id": "ecc:rules-distill",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. Use when the same principle keeps recurring across skills and belongs in a rule file instead."
+    },
+    {
+      "id": "ecc:rust-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications. Use when writing or reviewing Rust code and ownership, error handling, traits, or co"
+    },
+    {
+      "id": "ecc:rust-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology. Use when writing Rust tests — unit, integration, async, property-based"
+    },
+    {
+      "id": "ecc:safety-guard",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --force, DROP TABLE) for confirmation, Freeze locks writes to one directory, and Guard combines both. Advisor"
+    },
+    {
+      "id": "ecc:santa-method",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output ships, with a fix-and-re-review convergence loop and human escalation cap. Use when gating publishing, pro"
+    },
+    {
+      "id": "ecc:scientific-db-pubmed-database",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed literature monitoring. Use when a task needs biomedical literature from PubMed "
+    },
+    {
+      "id": "ecc:scientific-db-uspto-database",
+      "provider": "ecc",
+      "role": "base_de_donnees",
+      "description": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use when a task needs official United States patent or trademark"
+    },
+    {
+      "id": "ecc:scientific-pkg-gget",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evidence logs. Use when a task needs quick bioinformatics lookup "
+    },
+    {
+      "id": "ecc:scientific-thinking-literature-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation checks, and evidence logging. Use when the task is to fin"
+    },
+    {
+      "id": "ecc:scientific-thinking-scholar-evaluation",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback. Use when evaluating academic or scientific work — paper"
+    },
+    {
+      "id": "ecc:search-first",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build. Launches the researcher agent for non-trivial needs. Use when"
+    },
+    {
+      "id": "ecc:security-bounty-hunter",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that qualify for real reports instead of noisy local-only findings. Use when hunting reportable, remotely"
+    },
+    {
+      "id": "ecc:security-review",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns."
+    },
+    {
+      "id": "ecc:security-scan",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.md, settings.json, MCP servers, hooks, and agent definitions."
+    },
+    {
+      "id": "ecc:seo",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the user wants better search visibility, SEO remediation, schema ma"
+    },
+    {
+      "id": "ecc:skill-comply",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full "
+    },
+    {
+      "id": "ecc:skill-host-compat",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR."
+    },
+    {
+      "id": "ecc:skill-scout",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, fork, or find a skill for a workflow."
+    },
+    {
+      "id": "ecc:skill-stocktake",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation."
+    },
+    {
+      "id": "ecc:social-graph-ranker",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable graph-ranking engine itself, not the broader outreach or networ"
+    },
+    {
+      "id": "ecc:social-publisher",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, W"
+    },
+    {
+      "id": "ecc:source-command-auto-update",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Pull the latest ECC repo changes and reinstall the current managed targets."
+    },
+    {
+      "id": "ecc:source-command-build-fix",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Detect the project build system and incrementally fix build/type errors with minimal safe changes."
+    },
+    {
+      "id": "ecc:source-command-cpp-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Comprehensive C++ code review for memory safety, modern C++ idioms, concurrency, and security. Invokes the cpp-reviewer agent."
+    },
+    {
+      "id": "ecc:source-command-ecc-guide",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Navigate ECC's current agents, skills, commands, hooks, install profiles, and docs from the live repository surface. This is the slash-command entrypoint for that navigation; the ecc-guide skill covers the same map for o"
+    },
+    {
+      "id": "ecc:source-command-epic-claim",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Claim an epic issue, stamp coordination state, and sync local ownership."
+    },
+    {
+      "id": "ecc:source-command-epic-decompose",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Break an epic into task children without creating task branches."
+    },
+    {
+      "id": "ecc:source-command-epic-publish",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Publish a validated epic update back to the issue and local cache."
+    },
+    {
+      "id": "ecc:source-command-epic-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Mark epic review requested, approved, or changes requested."
+    },
+    {
+      "id": "ecc:source-command-epic-sync",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Sync epic issue bodies, labels, and local coordination snapshots from GitHub."
+    },
+    {
+      "id": "ecc:source-command-epic-unblock",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Sweep blocked epic issues and reopen anything whose dependencies are closed."
+    },
+    {
+      "id": "ecc:source-command-epic-validate",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Validate epic readiness, dependencies, and coordination policy."
+    },
+    {
+      "id": "ecc:source-command-fastapi-review",
+      "provider": "ecc",
+      "role": "backend",
+      "description": "Review a FastAPI application for architecture, async correctness, dependency injection, Pydantic schemas, security, performance, and testability."
+    },
+    {
+      "id": "ecc:source-command-feature-dev",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Guided feature development with codebase understanding and architecture focus"
+    },
+    {
+      "id": "ecc:source-command-go-build",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes."
+    },
+    {
+      "id": "ecc:source-command-go-review",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Comprehensive Go code review for idiomatic patterns, concurrency safety, error handling, and security. Invokes the go-reviewer agent."
+    },
+    {
+      "id": "ecc:source-command-gradle-build",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Fix Gradle build errors for Android and KMP projects"
+    },
+    {
+      "id": "ecc:source-command-hookify",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Create hooks to prevent unwanted behaviors from conversation analysis or explicit instructions. Use to generate a new hook rule file from conversation analysis or a described behavior; the hookify-rules skill covers hook"
+    },
+    {
+      "id": "ecc:source-command-hookify-configure",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Enable or disable hookify rules interactively"
+    },
+    {
+      "id": "ecc:source-command-hookify-help",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Get help with the hookify system"
+    },
+    {
+      "id": "ecc:source-command-hookify-list",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "List all configured hookify rules"
+    },
+    {
+      "id": "ecc:source-command-instinct-export",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Export instincts from project/global scope to a file"
+    },
+    {
+      "id": "ecc:source-command-instinct-import",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Import instincts from file or URL into project/global scope"
+    },
+    {
+      "id": "ecc:source-command-instinct-status",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Show learned instincts (project + global) with confidence"
+    },
+    {
+      "id": "ecc:source-command-jira",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Retrieve a Jira ticket, analyze requirements, update status, or add comments. Uses the jira-integration skill and MCP or REST API."
+    },
+    {
+      "id": "ecc:source-command-learn",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Extract reusable patterns from the current session and save them as candidate skills or guidance. Use to review a session on demand and persist an approved skill file; continuous-learning-v2 is a separate, configurable S"
+    },
+    {
+      "id": "ecc:source-command-plan-canvas",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Open a plan or HTML artifact in the browser Plan Canvas for annotate-and-approve review. This is a thin slash-command entrypoint over the plan-canvas skill, which covers the full workflow and rules."
+    },
+    {
+      "id": "ecc:source-command-projects",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "List known projects and their instinct statistics"
+    },
+    {
+      "id": "ecc:source-command-promote",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Promote project-scoped instincts to global scope"
+    },
+    {
+      "id": "ecc:source-command-prune",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Delete pending instincts older than 30 days that were never promoted. Thin CLI wrapper for continuous-learning-v2's instinct-cli.py prune command; use to clean up stale pending instincts that were never reviewed or promo"
+    },
+    {
+      "id": "ecc:source-command-refactor-clean",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Safely identify and remove dead code with verification after each change."
+    },
+    {
+      "id": "ecc:source-command-review-pr",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Comprehensive PR review using specialized agents (code-reviewer, comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer, code-simplifier). Use for a multi-agent PR review pass; for the adversaria"
+    },
+    {
+      "id": "ecc:source-command-setup-pm",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Configure your preferred package manager (npm/pnpm/yarn/bun)"
+    },
+    {
+      "id": "ecc:source-command-test-coverage",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Analyze coverage, identify gaps, and generate missing tests toward the target threshold."
+    },
+    {
+      "id": "ecc:source-command-token-card",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Render a token-usage stat card from local agent session logs and commit it to the repo. Invokes the token-card skill."
+    },
+    {
+      "id": "ecc:source-command-update-codemaps",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Scan project structure and generate token-lean architecture codemaps."
+    },
+    {
+      "id": "ecc:source-command-update-docs",
+      "provider": "ecc",
+      "role": "documentation",
+      "description": "Sync documentation from source-of-truth files such as scripts, schemas, routes, and exports."
+    },
+    {
+      "id": "ecc:springboot-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work. Use when building or reviewing a Spring Boot backend — RES"
+    },
+    {
+      "id": "ecc:springboot-security",
+      "provider": "ecc",
+      "role": "relecteur",
+      "description": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services. Use when reviewing Spring Security authn/authz, validation, CSRF, s"
+    },
+    {
+      "id": "ecc:springboot-tdd",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring."
+    },
+    {
+      "id": "ecc:springboot-verification",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with JaCoCo coverage, OWASP dependency and secret scans, and di"
+    },
+    {
+      "id": "ecc:story-lifecycle",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Creates and tracks epics, breaks them into user stories, assigns them to sprints, and drives implementatio"
+    },
+    {
+      "id": "ecc:strategic-compact",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use when a session is approaching a context limit and a task phase is a natural place"
+    },
+    {
+      "id": "ecc:swift-actor-persistence",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design. Use when persisting data in Swift and a data race or thread-safety problem needs designing "
+    },
+    {
+      "id": "ecc:swift-concurrency-6-2",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types. Use when adopting Swift 6.2 concurrency — offloading with @conc"
+    },
+    {
+      "id": "ecc:swift-protocol-di-testing",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing. Use when Swift code needs testing and file system, network, or externa"
+    },
+    {
+      "id": "ecc:swiftui-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices. Use when building or reviewing SwiftUI views, @Observable "
+    },
+    {
+      "id": "ecc:taste",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipel"
+    },
+    {
+      "id": "ecc:taste-application",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the pack's measured LUT, cut at the measured cadence, weave in "
+    },
+    {
+      "id": "ecc:taste-distillation",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay plates, and a text spec for a generative model. Use whe"
+    },
+    {
+      "id": "ecc:tasteforge-video",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance audits; and offline planning that must fail"
+    },
+    {
+      "id": "ecc:tdd-workflow",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit, integration, and E2E tests. Use when writing a new featur"
+    },
+    {
+      "id": "ecc:team-agent-orchestration",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibility, and merge gates. Use when coordinating multiple agents in parallel across br"
+    },
+    {
+      "id": "ecc:team-builder",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domains, has the user select up to five, dispatches them in parallel on one task, and "
+    },
+    {
+      "id": "ecc:terminal-opener",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan with dry-run, JSON, capability detection, detached fallback, and standalone recovery modes. Use when Codex"
+    },
+    {
+      "id": "ecc:terminal-ops",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of what was executed and verified."
+    },
+    {
+      "id": "ecc:test-collaboration",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary contracts to stable TEST-IDs and executable evidence in the repository's existing test registry or TESTS"
+    },
+    {
+      "id": "ecc:tinystruct-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct — including generating the bin/dispatcher and bin/dispatcher.cmd launcher "
+    },
+    {
+      "id": "ecc:token-budget-advisor",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Offer a choice of response depth (25%/50%/75%/100%) with token estimates before answering, then answer at that level. Use when the user asks to control response length or token budget, such as 'token budget', 'short vers"
+    },
+    {
+      "id": "ecc:token-card",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it into the repository as a file. Use when someone wants a current usage figure in a README, or asks for a sh"
+    },
+    {
+      "id": "ecc:typescript-patterns",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers strict compiler configuration, type design, narrowing, discriminated unions, generics, async and error"
+    },
+    {
+      "id": "ecc:ui-demo",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural pacing, a"
+    },
+    {
+      "id": "ecc:ui-to-vue",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue."
+    },
+    {
+      "id": "ecc:uncloud",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspecting logs, or managing machines and volumes with "
+    },
+    {
+      "id": "ecc:unified-memory",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault. Use when an agent must save work state, transfer context, resume anoth"
+    },
+    {
+      "id": "ecc:unified-notifications-ops",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collaps"
+    },
+    {
+      "id": "ecc:verification-loop",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review — then produce a PASS/FAIL verification report. Use when verifying work after co"
+    },
+    {
+      "id": "ecc:video-editing",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. U"
+    },
+    {
+      "id": "ecc:videodb",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and refr"
+    },
+    {
+      "id": "ecc:visa-doc-translate",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual PDF pairing the original image with a formatted certified-sty"
+    },
+    {
+      "id": "ecc:vite-patterns",
+      "provider": "ecc",
+      "role": "outillage",
+      "description": "Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pre-bundling, and build optimization. Activate when working with vite.config.ts, Vite plugins, or Vite-ba"
+    },
+    {
+      "id": "ecc:vue-patterns",
+      "provider": "ecc",
+      "role": "frontend",
+      "description": "Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nuxt SSR patterns. Activates for Vue, Nuxt, Vite, or Pinia projects. Use when build"
+    },
+    {
+      "id": "ecc:windows-desktop-e2e",
+      "provider": "ecc",
+      "role": "testeur",
+      "description": "E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Use when writing E2E tests for a Windows native desktop app with pywinauto or UI Automation."
+    },
+    {
+      "id": "ecc:workspace-surface-audit",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value ECC-native skills, hooks, agents, and operator workflows. Use when the user wants help setting up"
+    },
+    {
+      "id": "ecc:x-api",
+      "provider": "ecc",
+      "role": "coordinateur",
+      "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X pr"
+    },
+    {
+      "id": "emil-design-eng",
+      "provider": "local",
+      "role": "frontend",
+      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great."
+    },
+    {
+      "id": "figma:figma-code-connect",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update ."
+    },
+    {
+      "id": "figma:figma-code-workflows",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Import or upload local HTML or project files into Figma, choose editable Design frames, runnable Code Layers or standalone Code (also known as Make), and repair imported previews. Use only when the user explicitly names "
+    },
+    {
+      "id": "figma:figma-create-new-file",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call."
+    },
+    {
+      "id": "figma:figma-design-to-code",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design as "
+    },
+    {
+      "id": "figma:figma-generate-design",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take th"
+    },
+    {
+      "id": "figma:figma-generate-diagram",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, rende"
+    },
+    {
+      "id": "figma:figma-generate-library",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variab"
+    },
+    {
+      "id": "figma:figma-generative-plugins",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "**MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or extend a reusable generative Figma plugin."
+    },
+    {
+      "id": "figma:figma-implement-motion",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this"
+    },
+    {
+      "id": "figma:figma-shaders",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "**MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks to create, author, change, fix, or iterate on a shader effect, shader fill, custom effect, custom fil"
+    },
+    {
+      "id": "figma:figma-spec",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "This skill is required to create, read, edit, review, or comment on Figma specs. You must read it when working on a PRD, brief, RFC or any kind of document in either a standalone Figma spec or a Figma spec embedded in a "
+    },
+    {
+      "id": "figma:figma-swiftui",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / token"
+    },
+    {
+      "id": "figma:figma-use",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whe"
+    },
+    {
+      "id": "figma:figma-use-figjam",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+    },
+    {
+      "id": "figma:figma-use-motion",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or"
+    },
+    {
+      "id": "figma:figma-use-slides",
+      "provider": "figma",
+      "role": "frontend",
+      "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+    },
+    {
+      "id": "google-drive:google-docs",
+      "provider": "google-drive",
+      "role": "documentation",
+      "description": "Create and edit native Google Docs through connected tools."
+    },
+    {
+      "id": "google-drive:google-drive",
+      "provider": "google-drive",
+      "role": "coordinateur",
+      "description": "Use this skill to find and manage files in Google Drive, including organizing files, managing sharing, exporting files, and checking revision history. When a request also involves editing a file's contents, use the corre"
+    },
+    {
+      "id": "google-drive:google-drive-comments",
+      "provider": "google-drive",
+      "role": "coordinateur",
+      "description": "Write, reply to, and resolve Google Drive comments on Docs, Sheets, Slides, and Drive files with evidence-backed location context. Use when the user asks to leave comments, review a file with comments, respond to comment"
+    },
+    {
+      "id": "google-drive:google-sheets",
+      "provider": "google-drive",
+      "role": "coordinateur",
+      "description": "Analyze and edit connected Google Sheets with range precision. Use when the user wants to create Google Sheets, find a spreadsheet, inspect tabs or ranges, search rows, plan formulas, create or repair charts, clean or re"
+    },
+    {
+      "id": "google-drive:google-slides",
+      "provider": "google-drive",
+      "role": "documentation",
+      "description": "Route Google Slides authoring requests and derive a design system from a native template or reference deck. Use this skill when the user provides an existing native Google Slides deck as a template, reference, or prior-p"
+    },
+    {
+      "id": "gpt-06fdec8cbc2a194f36b2d2f0832fff20:instructions",
+      "provider": "gpt-06fdec8cbc2a194f36b2d2f0832fff20",
+      "role": "coordinateur",
+      "description": "Default instructions for the Assistant de veille technologique plugin."
+    },
+    {
+      "id": "heygen:automated-content-creator",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Plan, produce, and keep improving a recurring video series for YouTube, TikTok, Instagram, or other platforms with HeyGen, run as a scheduled task with the user publishing each video. Use for an ongoing content strategy "
+    },
+    {
+      "id": "heygen:captions",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create and time video subtitles, opening hook captions, and expressive mid-video emphasis in Python. Use for readable speech-synchronized text and coordinated caption treatments in an edited video; preserve a complete tr"
+    },
+    {
+      "id": "heygen:faceless-explainer",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create narrated faceless explainers with HeyGen speech, Python motion graphics, style-matched illustrations, captions, and a reusable editing project. Use to explain one focused question through a developed example and v"
+    },
+    {
+      "id": "heygen:general-video",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Catch-all for video requests only when no specialized HeyGen video skill matches. All UGC, explainer, picture-story, and talking-head videos use their matching skills first. Otherwise prefer direct text-to-video, image-t"
+    },
+    {
+      "id": "heygen:motion-graphics",
+      "provider": "heygen",
+      "role": "frontend",
+      "description": "Design and render focused video motion graphics in Python, including full-screen explainers, charts, diagrams, icon systems, and overlays on presenter footage. Use for coded editorial graphics; use the captions skill for"
+    },
+    {
+      "id": "heygen:narrator",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create narration voiceovers with HeyGen speech synthesis and hand off verified audio and timing for editing. Use for standalone voiceovers or a parent video's off-screen narration; preserve approved wording and voice ide"
+    },
+    {
+      "id": "heygen:picture-video",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create narrated picture-story videos with OpenAI native images, one continuous HeyGen Voice narration, Python editing, and synchronized subtitles. Use for stories, explainers, history, and educational videos composed of "
+    },
+    {
+      "id": "heygen:script-writer",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Write and revise spoken video scripts for UGC, explainers, talking-head videos, and picture stories. Use for audience-focused hooks, clear narrative development, evidence-based claims, and useful endings before video or "
+    },
+    {
+      "id": "heygen:talking-head",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create edited talking-head videos with a confirmed HeyGen avatar and look, relevant B-roll, code-generated music and motion graphics, and reusable editing source. Use for presenter-led videos with post-production; delive"
+    },
+    {
+      "id": "heygen:ugc-product",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create faceless, narrated product UGC videos, 30 seconds by default, with HeyGen Video 1, using real product references, hands-only or first-person demonstrations, an off-screen voiceover, and captions. Use for product-l"
+    },
+    {
+      "id": "heygen:ugc-review",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create creator-led UGC reviews, brand demonstrations, and scenario-led talking videos, 30 seconds by default, with HeyGen Video 1. Use for a presenter's evidence-led explanation or assessment, with an optional physical p"
+    },
+    {
+      "id": "heygen:ugc-try-on",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create creator-led UGC try-on videos for garments, footwear, bags, jewelry, and wearable accessories, 30 seconds by default, with HeyGen Video 1. Use for an outfit reveal, consistent on-body views, texture details, movem"
+    },
+    {
+      "id": "heygen:ugc-tutorial",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create step-by-step UGC product tutorials, 30 seconds by default, with HeyGen Video 1. Use when the viewer should learn a verified physical procedure through clear ordered actions, hands-only by default with a voiceover "
+    },
+    {
+      "id": "heygen:ugc-unboxing",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create creator-led UGC unboxing videos, 30 seconds by default, with HeyGen Video 1, moving from a sealed package to a one-time reveal, product inspection, and grounded reaction. Use when the creator's discovery is the st"
+    },
+    {
+      "id": "heygen:ugc-voiceless",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create short product ads driven by mood, tactile sound, and visual rhythm. Use when users ask for ASMR, vibe-led or vibe-driven UGC, sensory or aesthetic product ads, satisfying unboxings, silent routines, or related moo"
+    },
+    {
+      "id": "heygen:ugc-website",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Create creator-led UGC website or SaaS videos, 30 seconds by default, with one HeyGen avatar video of the user's chosen avatar speaking the whole script and real website screenshots, each filling the frame, cut in over t"
+    },
+    {
+      "id": "heygen:video-editing",
+      "provider": "heygen",
+      "role": "coordinateur",
+      "description": "Edit and finish videos in Python with scene assembly, layered media, narration, music, sound effects, and reproducible exports. Use for coded post-production when the selected workflow permits local editing; motion graph"
+    },
+    {
+      "id": "imagegen",
+      "provider": "codex",
+      "role": "coordinateur",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new "
+    },
+    {
+      "id": "impeccable",
+      "provider": "local",
+      "role": "frontend",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, setti"
+    },
+    {
+      "id": "openai-docs",
+      "provider": "codex",
+      "role": "documentation",
+      "description": "Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex"
+    },
+    {
+      "id": "openai-templates:artifact-template-business-review",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Business Review template and its retained reference file. Use when the user selects or names Business Review. Review business performance, KPIs, segment results, strategic priorities, deci"
+    },
+    {
+      "id": "openai-templates:artifact-template-design-report",
+      "provider": "openai-templates",
+      "role": "frontend",
+      "description": "Create a document using the Design Report template and its retained reference file. Use when the user selects or names Design Report. Produce design reports with an executive summary, key findings, implications, recommen"
+    },
+    {
+      "id": "openai-templates:artifact-template-experiment-analysis",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a document using the Experiment Analysis template and its retained reference file. Use when the user selects or names Experiment Analysis. Analyze experiments with hypotheses, methodology, results, interpretation,"
+    },
+    {
+      "id": "openai-templates:artifact-template-financial-budget",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a spreadsheet using the Financial Budget template and its retained reference file. Use when the user selects or names Financial Budget. Model actuals, budget and scenario forecasts, variances, cash runway, and dep"
+    },
+    {
+      "id": "openai-templates:artifact-template-investment-committee-memo",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a document using the Investment Committee Memo template and its retained reference file. Use when the user selects or names Investment Committee Memo. Prepare investment committee memos with the thesis, transactio"
+    },
+    {
+      "id": "openai-templates:artifact-template-legal-memorandum",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a document using the Legal Memorandum template and its retained reference file. Use when the user selects or names Legal Memorandum. Draft legal memoranda with the issue, brief answer, relevant facts, analysis, an"
+    },
+    {
+      "id": "openai-templates:artifact-template-market-trends-report",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Market Trends Report template and its retained reference file. Use when the user selects or names Market Trends Report. Communicate market or industry trends, supporting evidence, implicat"
+    },
+    {
+      "id": "openai-templates:artifact-template-minimal-letterhead",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a document using the Minimal Letterhead template and its retained reference file. Use when the user selects or names Minimal Letterhead. Write professional business letters with sender, recipient, message, and sig"
+    },
+    {
+      "id": "openai-templates:artifact-template-operating-calendar",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a spreadsheet using the Operating Calendar template and its retained reference file. Use when the user selects or names Operating Calendar. Plan annual and monthly operating milestones, campaigns, launches, deadli"
+    },
+    {
+      "id": "openai-templates:artifact-template-operating-review",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Operating Review template and its retained reference file. Use when the user selects or names Operating Review. Run weekly operating reviews with scorecards, functional updates, risks, dec"
+    },
+    {
+      "id": "openai-templates:artifact-template-project-kickoff",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Project Kickoff template and its retained reference file. Use when the user selects or names Project Kickoff. Align teams on project goals, scope, roles, milestones, risks, and the working"
+    },
+    {
+      "id": "openai-templates:artifact-template-project-tracker",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a spreadsheet using the Project Tracker template and its retained reference file. Use when the user selects or names Project Tracker. Manage workstreams, tasks, owners, status, priority, dates, launch pulse, and a"
+    },
+    {
+      "id": "openai-templates:artifact-template-sales-pipeline",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a spreadsheet using the Sales Pipeline template and its retained reference file. Use when the user selects or names Sales Pipeline. Track opportunities, stages, owners, deal sizes, probabilities, forecasts, next s"
+    },
+    {
+      "id": "openai-templates:artifact-template-simple-dark-mode",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Simple Dark Mode template and its retained reference file. Use when the user selects or names Simple Dark Mode. Create clean dark-mode presentations with bold typography, simple sections, "
+    },
+    {
+      "id": "openai-templates:artifact-template-simple-light-mode",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Simple Light Mode template and its retained reference file. Use when the user selects or names Simple Light Mode. Create clean light-mode presentations with spacious typography, simple sec"
+    },
+    {
+      "id": "openai-templates:artifact-template-strategy-memorandum",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a document using the Strategy Memorandum template and its retained reference file. Use when the user selects or names Strategy Memorandum. Present strategic context, choices, rationale, risks, milestones, and a cl"
+    },
+    {
+      "id": "openai-templates:artifact-template-system-design",
+      "provider": "openai-templates",
+      "role": "frontend",
+      "description": "Create a document using the System Design template and its retained reference file. Use when the user selects or names System Design. Document system architecture, requirements, components, data flows, APIs, tradeoffs, a"
+    },
+    {
+      "id": "openai-templates:artifact-template-team-alignment",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a presentation using the Team Alignment template and its retained reference file. Use when the user selects or names Team Alignment. Facilitate team offsites and planning with context, goals, priorities, decisions"
+    },
+    {
+      "id": "openai-templates:artifact-template-three-statement-forecast",
+      "provider": "openai-templates",
+      "role": "coordinateur",
+      "description": "Create a spreadsheet using the Three-Statement Forecast template and its retained reference file. Use when the user selects or names Three-Statement Forecast. Build an integrated income statement, balance sheet, and cash"
+    },
+    {
+      "id": "pdf:pdf",
+      "provider": "pdf",
+      "role": "documentation",
+      "description": "Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms. Use Poppler rendering plus Python tools such as reportlab, pdfplumber, and pypdf for generation and extractio"
+    },
+    {
+      "id": "plugin-management:plugin-management",
+      "provider": "plugin-management",
+      "role": "coordinateur",
+      "description": "Discover and suggest relevant plugins, inspect app permissions and dependencies, and manage plugin connections or removal. Use when the user asks about plugins or when a task would materially benefit from an external app"
+    },
+    {
+      "id": "presentations:Presentations",
+      "provider": "presentations",
+      "role": "documentation",
+      "description": "Read, create or edit PowerPoint or Google Slides decks. Use for presentation, slide deck, PowerPoint, PPT, PPTX, or Google Slides requests."
+    },
+    {
+      "id": "public-api-finder",
+      "provider": "local",
+      "role": "coordinateur",
+      "description": "Trouver et comparer des API publiques ou gratuites depuis public-apis/public-apis pour choisir une source de donnees ou une integration."
+    },
+    {
+      "id": "review-agent",
+      "provider": "codex",
+      "role": "coordinateur",
+      "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review inst"
+    },
+    {
+      "id": "security-audit",
+      "provider": "local",
+      "role": "relecteur",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the com"
+    },
+    {
+      "id": "sites:sites",
+      "provider": "sites",
+      "role": "coordinateur",
+      "description": "Use Sites when the user wants a website built for them (including a landing page, portfolio, dashboard, portal, tracker, hub, game, event registration, or tool), requests changes to a website already built with Sites, wa"
+    },
+    {
+      "id": "sites:sites-remix",
+      "provider": "sites",
+      "role": "coordinateur",
+      "description": "Remix a Site built with the Sites plugin into a new Site. Use when the user has identified the source Site and asks to remix it."
+    },
+    {
+      "id": "skill-creator",
+      "provider": "codex",
+      "role": "coordinateur",
+      "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources."
+    },
+    {
+      "id": "skill-installer",
+      "provider": "codex",
+      "role": "outillage",
+      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private re"
+    },
+    {
+      "id": "spreadsheets:excel-live-control",
+      "provider": "spreadsheets",
+      "role": "coordinateur",
+      "description": "Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established live Excel task. Do not use for "
+    },
+    {
+      "id": "spreadsheets:Spreadsheets",
+      "provider": "spreadsheets",
+      "role": "coordinateur",
+      "description": "Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation. Do not u"
+    },
+    {
+      "id": "taste-skill:design-taste-frontend",
+      "provider": "taste-skill",
+      "role": "frontend",
+      "description": ">-"
+    },
+    {
+      "id": "template-creator:template-creator",
+      "provider": "template-creator",
+      "role": "coordinateur",
+      "description": "Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference document, presentation, spreadshe"
+    },
+    {
+      "id": "visualize:visualize",
+      "provider": "visualize",
+      "role": "coordinateur",
+      "description": "Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulati"
+    },
+    {
+      "id": "work-pets:create-pet",
+      "provider": "work-pets",
+      "role": "coordinateur",
+      "description": "Create, repair, validate, preview, upload, or activate an animated v2 pet in ChatGPT Work mode from a character idea, brand cue, or reference image. Use for new ChatGPT Pets, custom mascots, non-pixel styles, and unattac"
+    },
+    {
+      "id": "work-pets:pets",
+      "provider": "work-pets",
+      "role": "coordinateur",
+      "description": "List, inspect, select, download, or delete animated pets in ChatGPT Work mode. Use for an explicit pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking."
+    },
+    {
+      "id": "work-pets:update-pet",
+      "provider": "work-pets",
+      "role": "coordinateur",
+      "description": "Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet. Use for a pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and othe"
+    },
+    {
+      "id": "egm:egm-bootstrap",
+      "provider": "egm",
+      "role": "coordinateur",
+      "description": "Documente l’architecture d’un projet existant."
+    },
+    {
+      "id": "egm:egm-brainstorm",
+      "provider": "egm",
+      "role": "coordinateur",
+      "description": "Clarifie une idée avec des avis indépendants."
+    },
+    {
+      "id": "egm:egm-draft",
+      "provider": "egm",
+      "role": "architecte",
+      "description": "Transforme une idée en spécification technique."
+    },
+    {
+      "id": "egm:egm-drift-report",
+      "provider": "egm",
+      "role": "relecteur",
+      "description": "Repère les écarts entre code et spécification."
+    },
+    {
+      "id": "egm:egm-resolve",
+      "provider": "egm",
+      "role": "coordinateur",
+      "description": "Accompagne le traitement des remarques de revue."
+    },
+    {
+      "id": "egm:egm-review",
+      "provider": "egm",
+      "role": "relecteur",
+      "description": "Relit une conception avec des agents à contexte neuf."
+    },
+    {
+      "id": "egm:egm-review-loop",
+      "provider": "egm",
+      "role": "relecteur",
+      "description": "Organise une boucle de relecture spécialisée."
+    },
+    {
+      "id": "agent-reach",
+      "provider": "agent-reach",
+      "role": "documentation",
+      "description": "Recherche et lit des contenus web et vidéo sur plusieurs plateformes."
+    },
+    {
+      "id": "equipe-web:php-security-audit",
+      "provider": "equipe-web",
+      "role": "relecteur",
+      "description": "Repère les risques d’exposition des secrets PHP sans lire leurs valeurs."
+    },
+    {
+      "id": "equipe-web:php-mvc-architecture-review",
+      "provider": "equipe-web",
+      "role": "architecte",
+      "description": "Vérifie l’architecture PHP MVC et propose un refactoring minimal sans modification."
+    }
+  ]
+}

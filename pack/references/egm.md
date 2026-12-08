@@ -1,0 +1,13 @@
+# EGM — relecture facultative avec contexte neuf
+
+Fournisseur : google/elephant-goldfish-model. Cette édition conserve les sources EGM 0.1.1 sous `egm/`, avec leur licence et attributions, sans installer le plugin egm@egm. Aucune nouvelle fiche permanente n’est ajoutée aux neuf agents. Voir aussi [le mode Goldfish portable](../../docs/goldfish.md).
+
+Le coordinateur peut proposer EGM pour une authentification, des permissions, un schéma de données, une refonte ou une décision importante. Pas d’activation systématique sur une petite correction. L’accord d’installation ne vaut pas accord pour lancer une revue ou modifier le projet. Respecter les skills à invocation manuelle : demander leur sélection explicite lorsqu’elle est requise par le fournisseur ou le client.
+
+Répartition : l’architecte prépare le document ; le coordinateur choisit avec l’utilisateur les fichiers de référence nécessaires ; les reviewers temporaires examinent le document sans hériter du chat ; le relecteur reçoit les constats et le coordinateur les consolide. L’utilisateur tranche. Les règles d’accord, sauvegarde, tests, commit et push du projet restent prioritaires.
+
+Choisir seulement le skill utile : egm-brainstorm pour clarifier une idée, egm-draft pour une proposition technique, egm-review ou egm-review-loop pour une relecture, egm-resolve pour traiter les constats, egm-drift-report pour comparer code et spécification, egm-bootstrap pour documenter un existant. Bootstrap et resolve peuvent écrire : ne pas les exécuter dans un audit en lecture seule ni sans accord couvrant leurs fichiers.
+
+Lire le SKILL.md retenu et docs/codex.md du fournisseur avant son exécution. Les revues Goldfish exigent de vrais contextes séparés : avec spawn_agent, utiliser fork_turns="none" et fournir uniquement mission, contraintes approuvées, document et références ciblées. Ne pas transmettre le chat ou la mémoire globale ; les contraintes de sécurité et de périmètre doivent néanmoins être explicites dans le brief. Sans cette capacité, signaler la limite et ne pas appeler une auto-relecture « Goldfish ».
+
+Les rapports et échanges destinés à l’utilisateur restent en français ; les identifiants et noms techniques restent en anglais selon les règles du projet. Le fournisseur propose par défaut des documents et standards en anglais : les préférences explicites de l’utilisateur gardent priorité. Stocker les rapports seulement aux emplacements approuvés et existants ; ne pas créer une seconde mémoire ou réécrire AGENTS.md automatiquement. Un rapport favorable ne remplace jamais les tests ni une validation humaine. Ne pas activer de hook, nouvelle télémétrie ou connexion externe pour EGM.

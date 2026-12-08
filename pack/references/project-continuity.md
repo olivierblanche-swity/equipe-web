@@ -1,0 +1,11 @@
+# Continuité des demandes ponctuelles
+
+La mémoire de projet ne dépend pas de l’installation d’Équipe Web. Le skill utilisateur `project-continuity` et la consigne globale Codex entretiennent `.codex/SUIVI.md` pour les missions autorisant des écritures. Aucun hook, observateur ou tâche de fond n’est nécessaire. Sans ce skill installé sur le poste, les règles ci-dessous suffisent à Équipe Web.
+
+Au démarrage, identifier le projet et lire l’état courant du suivi existant, même s’il provient d’une mission sans équipe. Vérifier les chemins, fichiers et état Git présents ; ne pas assimiler une observation historique à une validation actuelle. Les accords restent liés à leur mission et à leurs effets, jamais transférés automatiquement à une nouvelle tâche.
+
+Conserver ce fichier comme unique suivi actif. L’agent d’une demande ponctuelle le tient ; lorsque l’équipe travaille réellement, le coordinateur prend le relais comme rédacteur unique. Après une étape significative ou une erreur, et avant de rendre la main, actualiser sobrement l’objectif, l’état réel, les fichiers concernés, décisions, vérifications et limites, blocages et prochaine action. Relire avant édition pour ne pas écraser un autre ajout. Aucune écriture en lecture seule, aucun secret, aucun faux résultat, aucune purge d’historique.
+
+Lors de setup, un SUIVI.md léger ou un AGENTS.md de continuité existant n’est pas un fichier obsolète à remplacer. Les conserver et traiter leurs différences comme une migration documentaire ciblée. Le mode plan de l’installateur peut signaler MIGRATION_REQUIRED : c’est sa protection normale contre l’écrasement, pas une justification pour effacer le suivi. Présenter les seules fusions nécessaires et obtenir l’accord prévu ; préserver les faits, les entrées et les autres préférences. Le modèle de SUIVI peut apporter des sections manquantes sans vider le contenu existant.
+
+Si un autre outil utilise déjà une mémoire distincte, l’identifier avant de créer un second suivi ; proposer son raccordement ou sa fusion, sans duplication silencieuse. Sans Git, ne pas l’initialiser ; dans un dépôt, vérifier les exclusions et le suivi des fichiers avant de conserver des données privées. Le transfert entre PC exige une opération distincte ; ne recopier aucun chemin local étranger.

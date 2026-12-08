@@ -241,7 +241,7 @@ Non. Le projet peut utiliser ses fichiers locaux. Si un coffre existe, ses fiche
 
 Le lecteur [obsidian-project.cjs](pack/scripts/obsidian-project.cjs) consulte un registre local configuré par l’utilisateur ; il ne synchronise pas les coffres et ne lit pas le contenu des notes. Un [exemple désactivé](examples/obsidian-projects.example.json) est fourni. Le registre actif reste hors du dépôt public.
 
-L’apprentissage peut être complété par le skill distinct [apprendre-avec-obsidian](https://github.com/olivierblanche-swity/apprendre-avec-obsidian). Il n’est pas installé automatiquement par Équipe Web.
+L’apprentissage peut être complété par un skill pédagogique tel que `apprendre-avec-obsidian`, à récupérer et vérifier séparément. Il n’est pas installé automatiquement par Équipe Web.
 
 ## Vérifications et limites
 
@@ -251,6 +251,6 @@ Les scripts et profils ne garantissent pas la disponibilité des modèles, l’e
 
 ## Sources et licences
 
-Équipe Web est un travail personnel d’Olivier, construit et affiné avec des assistants IA. Les sources EGM sont un composant tiers distinct dont la licence Apache-2.0 et les attributions sont conservées. Voir [LICENCES.md](LICENCES.md).
+Équipe Web a été construit et affiné avec des assistants IA. Les sources EGM sont un composant tiers distinct dont la licence Apache-2.0 et les attributions sont conservées. Voir [LICENCES.md](LICENCES.md).
 
 Le dépôt public ne signifie pas que tous les composants partagent la même licence. Aucune licence générale nouvelle n’est attribuée aux fichiers personnels par cette publication.

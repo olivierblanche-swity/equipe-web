@@ -73,7 +73,7 @@
     "egm/skills/egm-review-loop/assets/icon.svg": "f598e1104b0f025871b596e369291a0f2ed26b46e78561d695d3c1a205822b57",
     "egm/skills/egm-review-loop/SKILL.md": "9e87cf19aed1c90bd679dd6b269f00e814c825e27fcc6a82be2d5e61ab5f5cea",
     "examples/obsidian-projects.example.json": "e29f741aa98a35afe8c6f6c37e2ba16d5b7bf2a6731763b0d31d8821cb47b70e",
-    "LICENCES.md": "b37268e184792f5e276ed73d0daf6ceb14050976d00e10906eecc6212f45eca1",
+    "LICENCES.md": "78483dafd320158984cb8c2450a64b3347d57e127c619882e07a0c61841f1f9f",
     "pack/assets/pack-v29/.codex/AGENT_VALIDATION.md": "a279214a58cc60d6b297b45c23a9d9044aa48527d20c0e8e2fad500165ff45fa",
     "pack/assets/pack-v29/.codex/agents/architecte.toml": "7c957add0222be3bd18bfab57b73a9aa7916dc942686ab899270e7aa4d13d4ec",
     "pack/assets/pack-v29/.codex/agents/backend.toml": "c1dce96feaa9e802b05a6a4a41501ff46623c7754f33c97d207c6f41a0751ef1",
@@ -152,8 +152,8 @@
     "pack/tests/installer.test.cjs": "00ef8c510e4b0976b2fe64481303d97df6eb88d997c609f5b9c7135921ab9432",
     "pack/tests/user-profile.test.cjs": "549a53f3f69b86ef3efd77c12c9b7040cd45e2354397966f4b1a98fee2effbc1",
     "pack/user-profile.json": "9229e5c94c4542622f5e6616dfeec9b884325926ee806799014fe36ca3a4fb56",
-    "README.md": "e84e6324c0bbc936d8f81f08f43a4078a14ff41435734f87cfa6a8b3c1dcd446",
+    "README.md": "ea5dc5f91fcbdb6788945cc4c0db8b56c3f5154e76c93eb762e9da32f75d8aed",
     "scripts/verify.cjs": "82916341385c7ff1ade69e3d89c336696cc5e9f7ac4e3b230fe737aeaab8f2e4",
-    "VALIDATION.md": "d00bbec22b5f3456faed91db50a1d0518bd3d1033c904886d42af5cb767bf536"
+    "VALIDATION.md": "a9f918f1d0ef2adf76a8c133040cb3c629da97705bbad292120ba879adbe7648"
   }
 }

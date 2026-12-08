@@ -12,6 +12,7 @@ Contrôles exécutés le 8 décembre 2026 sur la copie préparée pour publicati
 | Liens des procédures | Liens Markdown locaux des guides, skills et références du pack contrôlés ; aucune cible manquante détectée sur ce périmètre |
 | Distribution de fichiers | Aucun dossier dashboard, hook ou skill dashboard livré ; renvois opérationnels retirés ; aucun exécutable précompilé ni plugin.json ; anciens scripts d’installation/mise à jour du plugin exclus |
 | Profils et données personnelles | Neuf profils TOML ; exemple personnel désactivé ; registres privés et configurations locales exclus ; contrôle des fichiers sortants contre secrets probables et chemins de l’auteur |
+| Relecture des fichiers publiés | Les 152 fichiers ont été contrôlés : mentions nominatives et lien vers un autre dépôt personnel retirés des textes publics ; aucun email, chemin personnel, nom de machine privée ou secret probable détecté. Les exemples génériques et attributions tierces sont conservés. Le compte propriétaire GitHub et les métadonnées des commits sont distincts du contenu des fichiers. |
 | Intégrité | Manifeste du modèle recalculé après adaptation ; manifeste de l’édition publique contrôlé avant publication |
 
 ## Limites

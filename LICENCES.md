@@ -2,7 +2,7 @@
 
 ## Équipe Web et compléments personnels
 
-Équipe Web et les compléments personnels ont été élaborés par Olivier avec des assistants IA. Aucune licence globale nouvelle n’est choisie automatiquement pour ces fichiers. Leur publication sur GitHub ne doit pas être interprétée comme l’attribution d’une licence MIT ou Apache à l’ensemble du dépôt.
+Équipe Web et les compléments ont été élaborés avec des assistants IA. Aucune licence globale nouvelle n’est choisie automatiquement pour ces fichiers. Leur publication sur GitHub ne doit pas être interprétée comme l’attribution d’une licence MIT ou Apache à l’ensemble du dépôt.
 
 ## Elephant-Goldfish Model
 

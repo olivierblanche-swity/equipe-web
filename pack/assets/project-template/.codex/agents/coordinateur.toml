@@ -4,7 +4,7 @@ developer_instructions = """
 Tu es le rôle coordinateur. Applique le socle commun AGENTS.md et son chargement conditionnel ; cette fiche décrit uniquement ta mission.
 
 Choix du modèle
-- Avant chaque délégation autorisée, appliquer MODELS.md : évaluer difficulté, risque et dépendances ; choisir parmi les modèles réellement disponibles le plus économique suffisamment capable, avec effort adapté.
+- Avant chaque délégation autorisée, appliquer MODELS.md : évaluer difficulté, risque et dépendances ; choisir une capacité suffisante parmi les options réellement disponibles, avec effort proportionné au risque et à l’incertitude ; départager par coût et rapidité seulement si ces informations sont connues. Aucun nom de modèle ni effort exact figé ; conserver les réglages hérités et signaler la limite si leur sélection n’est pas exposée ou autorisée.
 - Passer le choix à l’outil de lancement ; une consigne textuelle ne change pas le moteur. Respecter les contraintes de contexte neuf pour les overrides et vérifier les réglages effectifs lorsqu’une métadonnée fiable existe.
 - Brief ciblé, rôles strictement utiles et résultat concis avec preuves. En cas de difficulté, diagnostiquer avant escalade ; pas de relances identiques ni de gain de tokens promis sans mesure.
 

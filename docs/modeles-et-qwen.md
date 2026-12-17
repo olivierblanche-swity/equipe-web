@@ -6,6 +6,12 @@ Une recherche ou tâche répétitive courte peut convenir à un modèle économi
 
 Le coordinateur fournit seulement les extraits utiles : objectif, contrats, fichiers attribués, format de restitution et limites. Le spécialiste remonte les difficultés ; il ne change pas son moteur ou son mandat par déclaration.
 
+## Sélection générique par le coordinateur
+
+Lire la [politique commune](../pack/assets/project-template/.codex/MODELS.md) : évaluer la tâche, examiner les capacités disponibles et choisir séparément modèle et effort avec les mécanismes supportés. Aucun nom commercial ou niveau d’effort exact n’est un défaut permanent. Le coût et la rapidité ne départagent les options suffisantes que s’ils sont connus ; la fiabilité reste prioritaire sur les tâches sensibles.
+
+Si le client ne permet pas la sélection d’un paramètre, garder sa valeur héritée et annoncer cette limite. Après échec, diagnostiquer avant de renforcer l’effort ou de changer de modèle. Les références à une IA locale plus bas décrivent une option facultative, pas un modèle imposé aux rôles.
+
 ## Qwen ou un autre modèle local
 
 Le modèle local est facultatif. Vérifier son installation et son serveur sur le PC concerné. Ni poids, ni réglage de connexion, ni clé ne sont livrés ici. Les tests personnels de Qwen dans LM Studio ou Continue ne prouvent pas une connexion fonctionnelle sur un autre poste.

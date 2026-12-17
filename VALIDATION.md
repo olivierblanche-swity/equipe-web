@@ -32,7 +32,7 @@ Depuis la racine du dépôt, après avoir choisi un répertoire temporaire exist
 node scripts/verify.cjs
 node pack/tests/installer.test.cjs CHEMIN_ABSOLU_DU_DOSSIER_TEMPORAIRE
 node --test pack/tests/deux-pc.test.cjs pack/tests/user-profile.test.cjs
-node pack/assets/pack-v29/.codex/outils/tests/historique.test.cjs
+node pack/assets/project-template/.codex/outils/tests/historique.test.cjs
 ```
 
 Les suites créent leurs dépôts fictifs ; la dernière utilise le répertoire temporaire du système, ou `CODEX_HISTORY_TEST_DIR` si ce répertoire existant est explicitement défini. Ne pas les lancer contre un projet réel. Le vérificateur d’empreintes est en lecture seule et ne constitue pas un audit de sécurité complet.
@@ -44,3 +44,11 @@ La grille locale de 20 points avant publication a été consultée. Cette livrai
 - **03 — secrets :** vérification des fichiers sortants, exemples désactivés et configurations personnelles exclues.
 - **16 — liens :** vérification des liens locaux du README et des procédures du périmètre personnel.
 - **01–02, 04–15 et 17–20 : non applicables à cette livraison**, qui n’ajoute ni service de collecte, formulaire, paiement, frontend, cookies ou hébergement applicatif. La configuration et les obligations propres à GitHub ne sont pas auditées ici.
+
+## Mise à jour du 17 décembre 2026 — boucle et installation
+
+Les profils sont reliés à une procédure commune de boucle de qualité. Le dossier de modèles est renommé `pack/assets/project-template` ; installateur, tests et liens sont adaptés.
+
+Un essai local distinct, non embarqué dans ce dépôt, a exécuté des sous-agents d’analyse, test, réalisation et revue : 102 tests passent dès la première réalisation ; un défaut de seuil injecté volontairement produit quatre échecs ; revue indépendante, correction, retest et seconde revue aboutissent à 102/102. Contrat et tests inchangés par empreintes. Cet essai ne valide ni le chargement natif automatique des profils, ni l’arrêt à trois cycles, ni tous les clients. Voir [le détail de la méthode](docs/boucle-qualite.md).
+
+Contrôles rejoués sur cette édition : 11 scénarios installateur, 15 tests coordination/profils et 140 commandes de sauvegarde/récupération réussis ; 12 fichiers CJS syntaxiquement valides, neuf profils TOML parsés et 92 liens Markdown locaux du périmètre personnel résolus. Empreintes du modèle et de la distribution vérifiées ; recherche de données privées et secrets probables dans les fichiers sortants effectuée. Les exemples de chemins génériques des sources tierces ont été distingués des chemins personnels. Test de jonction Windows non exécuté faute de privilège. Une annexe de provenance absente du complément lead-dev a été rétablie avec ses références publiques. Aucun nouveau test navigateur, autre PC ou chargement natif automatique des profils.

@@ -1,20 +1,10 @@
-# Équipe Web — v29
+# Équipe Web
 
-Une équipe de neuf rôles pour accompagner les projets de développement web avec un assistant IA, du cadrage à la vérification et à la reprise du travail.
+Une équipe de neuf rôles pour accompagner un projet web : comprendre le besoin, concevoir, coder, tester, relire et corriger avec un assistant IA.
 
-**Distribution de dossiers et fichiers, sans plugin à installer.** Télécharger le dépôt ou le cloner, puis lire les guides et intégrer seulement les fichiers nécessaires au projet. Aucune commande `plugin install` n’est requise.
+Le dépôt fournit des **consignes, profils, modèles, procédures et outils locaux**. Le coordinateur choisit seulement les rôles utiles et maintient un suivi unique. Une petite correction peut être réalisée directement ; une revue indépendante nécessite une délégation adaptée.
 
-Deux usages sont possibles : **intégrer ces ressources dans son coffre Obsidian** pour les consulter avec son assistant, ou **demander à sa propre IA de créer un plugin adapté à son environnement** à partir de ces fichiers. Le dépôt ne fournit pas ce plugin prêt à installer : son format, ses permissions et ses tests dépendront de l’outil choisi.
-
-**Cette édition est publiée sans dashboard, bureau 3D, hooks d’observation ni exécutable.** Elle part du pack autonome conservé dans le coffre Obsidian de son auteur et en propose une copie portable, accompagnée des méthodes ajoutées au fil du travail.
-
-## Pourquoi cette équipe ?
-
-Le projet est né d’expérimentations pendant une formation en développement web : définir des responsabilités claires, éviter les interventions hors périmètre et conserver une trace des décisions et des erreurs corrigées.
-
-Les premiers essais comptaient davantage d’agents. L’organisation a ensuite été ramenée à neuf rôles et améliorée jusqu’au pack v29. La continuité entre les séances, les références Obsidian, les briefs ciblés et les contrôles réellement exécutés sont devenus des éléments centraux de la méthode.
-
-Équipe Web est un ensemble de consignes, modèles et outils. Copier des profils ne prouve pas qu’un client a chargé neuf agents, qu’il permet la délégation ou que les permissions sont isolées. Les capacités et consignes de la session restent déterminantes.
+La [boucle de qualité du code](docs/boucle-qualite.md) organise analyse, réalisation, tests, revue, correction et retest avec critères de sortie et conditions d’arrêt. Les capacités et permissions dépendent du client IA : copier un profil ne prouve ni son chargement ni l’isolation des agents.
 
 ## Les neuf rôles
 
@@ -36,7 +26,7 @@ Le coordinateur choisit seulement les rôles utiles. Une petite correction peut 
 
 ```text
 pack/
-├── assets/pack-v29/    modèles à intégrer dans un projet
+├── assets/project-template/    modèles à intégrer dans un projet
 ├── references/        procédures détaillées et catalogue de candidats
 ├── scripts/           installateur et utilitaires
 ├── skills/            workflows Équipe Web
@@ -50,58 +40,80 @@ egm/                   sources EGM 0.1.1 et licence Apache-2.0
 MANIFEST.json          empreintes de cette édition
 ```
 
-Les fichiers privés `.codex` à la racine de ce dépôt sont exclus de Git. Les `.codex` présents **dans les modèles** sont volontairement publiés : ce sont des modèles vierges et les profils de l’équipe, pas le suivi personnel de l’auteur.
+Les fichiers privés `.codex` à la racine de ce dépôt sont exclus de Git. Les `.codex` présents **dans les modèles** sont volontairement publiés : ce sont des modèles vierges et les profils de l’équipe, pas des suivis de projets réels.
 
 Le dépôt ne comprend pas les coffres personnels, index de projets, comptes, secrets, profils actifs ni configurations des deux PC. Les routeurs propres à la bibliothèque privée ne sont pas redistribués. Le catalogue de candidats ne fournit pas les centaines de skills externes qu’il mentionne.
 
-## Installation dans un projet
+## Installer les agents dans un projet
 
-### Prérequis
+### 1. Récupérer la distribution
 
-- Node.js 18 ou supérieur et Git déjà installés.
-- Un client IA capable de lire les consignes ; sa prise en charge des profils TOML et des sous-agents doit être vérifiée séparément.
-- Un projet existant, avec son propre dépôt Git et des permissions appropriées.
+Télécharger le ZIP depuis **Code → Download ZIP** sur GitHub puis l’extraire, ou cloner :
 
-Aucun téléchargement de dépendance ni changement de configuration globale n’est réalisé par l’installateur. Il ne faut pas installer cette équipe comme si la racine du dépôt était un skill unique : lire le workflow [setup](pack/skills/setup/SKILL.md).
+```powershell
+git clone https://github.com/olivierblanche-swity/equipe-web.git
+Set-Location .\equipe-web
+```
 
-### 1. Examiner l’existant
+Les commandes suivantes s’exécutent depuis ce dossier **equipe-web**, qui contient `pack/`. Le projet à équiper est un autre dossier ; ne pas utiliser la distribution elle-même comme cible.
 
-Lire les consignes du projet, son état Git et son suivi existant. Ne pas remplacer un historique ou des profils personnalisés par des modèles vierges.
+### 2. Vérifier les prérequis
 
-Les fichiers installés sont privés dans le projet cible. Les exclusions nécessaires sont :
+- Node.js 18 ou supérieur et Git déjà installés : vérifier avec `node --version` et `git --version`.
+- Un projet cible existant, avec son propre dépôt Git. Identifier sa racine avec `git -C CHEMIN_DU_PROJET rev-parse --show-toplevel`.
+- Un assistant capable de lire les consignes ; vérifier séparément ses capacités de profils et de sous-agents.
+
+Aucune dépendance npm n’est nécessaire pour les scripts. Ils n’installent pas de modèle et ne configurent pas les comptes de l’assistant.
+
+### 3. Préparer le projet cible
+
+Lire ses consignes, son suivi et son état Git. Pour un projet déjà équipé, consulter la section de mise à jour plus bas avant toute application.
+
+Fusionner ces lignes dans le `.gitignore` **du projet cible**, sans écraser ses règles :
 
 ```gitignore
 /.codex/
 /AGENTS.md
 ```
 
-Fusionner ces lignes avec les règles existantes dans le périmètre autorisé. Un fichier privé déjà suivi nécessite une intervention distincte ; l’installateur ne le désindexe pas.
+Ces fichiers sont privés dans le projet cible. Un fichier privé déjà suivi par Git nécessite une intervention distincte ; l’installateur ne le désindexe pas.
 
-### 2. Préparer un plan
+### 4. Examiner le plan
 
-Depuis la racine de ce dépôt :
+Exemple PowerShell : remplacer le chemin par la racine réelle du projet, en conservant les guillemets si elle contient des espaces.
 
-```text
-node pack/scripts/installer.cjs plan --target CHEMIN_ABSOLU_DU_PROJET
+```powershell
+$projet = 'C:\chemin\mon-projet'
+node .\pack\scripts\installer.cjs plan --target $projet
 ```
 
-Le plan ne crée rien dans le projet. Il indique les fichiers absents, identiques ou en conflit, les exclusions manquantes et un jeton lié à l’état examiné. La cible doit être la racine réelle du dépôt Git, distincte du dossier contenant le pack.
+Le JSON indique `ready`, les `blockers`, les fichiers `ADD`, `SAME` ou `CONFLICT`, et un `token`. Le plan n’écrit rien dans la cible. Résoudre les blocages et examiner les ajouts avant d’autoriser l’installation ; ne pas contourner un conflit.
 
-### 3. Appliquer le lot autorisé
+Sur macOS ou Linux, les mêmes scripts fonctionnent avec un chemin absolu adapté, par exemple `node pack/scripts/installer.cjs plan --target /chemin/mon-projet`.
 
-Après examen du plan et autorisation sur les changements concernés :
+### 5. Appliquer le plan autorisé
 
-```text
-node pack/scripts/installer.cjs apply --target CHEMIN_ABSOLU_DU_PROJET --token JETON_DU_PLAN --approval REFERENCE_NON_SENSIBLE_DE_L_ACCORD
+Après examen et accord sur l’installation, remplacer les deux valeurs d’exemple :
+
+```powershell
+node .\pack\scripts\installer.cjs apply --target $projet --token 'TOKEN_RETOURNE_PAR_LE_PLAN' --approval 'REFERENCE_DE_VOTRE_ACCORD'
 ```
 
-Le jeton n’est pas une autorisation humaine. L’application ajoute les fichiers manquants sans écraser les fichiers existants. Un conflit exige une migration ciblée. Le script ne réalise ni commit, ni push, ni installation de plugin. En cas d’échec partiel, conserver le rapport des fichiers créés et examiner l’état avant toute reprise ; aucun nettoyage automatique ne doit effacer les personnalisations.
+Le token lie l’application au plan examiné ; il ne remplace pas une autorisation humaine. S’il est périmé, refaire le plan. L’installateur ajoute `AGENTS.md` et les documents `.codex/`, dont les neuf profils `.codex/agents/*.toml` et `BOUCLE_QUALITE.md`. Il n’écrase pas les personnalisations et ne fait ni commit, ni push, ni enregistrement global de profils.
 
-### 4. Vérifier le client
+### 6. Utiliser les rôles dans son assistant
 
-Lire le [protocole de validation des profils](pack/assets/pack-v29/.codex/AGENT_VALIDATION.md). Vérifier que le client utilise les profils attendus, avec les outils et restrictions réellement disponibles. Un rôle déclaré « lecture seule » ne crée pas à lui seul une sandbox technique.
+Ouvrir **le projet cible** dans son éditeur et son assistant, puis démarrer une session avec le message de la section suivante. Demander de lire `AGENTS.md`, `.codex/SUIVI.md`, le profil du coordinateur et la procédure de boucle avant de répartir les tâches.
 
-Voir aussi [l’installation détaillée](pack/references/installation.md) et [la migration](pack/skills/migrer/SKILL.md).
+Avec Codex, vérifier les outils de sous-agents réellement disponibles. Les profils peuvent être lus explicitement pour guider des agents de mission ; leur simple copie ne les enregistre pas automatiquement par nom dans tous les clients. Pour un autre assistant, adapter ses mécanismes de profils ou appliquer les rôles successivement en annonçant cette limite. L’installateur ne modifie pas sa configuration globale.
+
+Rejouer les cas utiles du [protocole de validation des profils](pack/assets/project-template/.codex/AGENT_VALIDATION.md). Vérifier que les fichiers privés sont ignorés et non suivis, que les rôles lisent les bonnes consignes et que les tests annoncés s’exécutent. Un rôle déclaré « lecture seule » ne crée pas une sandbox technique.
+
+### Mettre à jour un projet déjà équipé
+
+Récupérer la distribution récente (`git pull --ff-only` dans un clone sans changements locaux), puis lancer **plan** sur le projet cible. Un conflit signifie qu’une comparaison et une fusion ciblée sont nécessaires, pas qu’il faut remplacer `.codex/`.
+
+Préserver le suivi, les décisions, les contrats et les profils personnalisés. Ne copier que les changements retenus et autorisés. Lire [la migration](pack/skills/migrer/SKILL.md) et [l’installation détaillée](pack/references/installation.md). Une mise à jour de ce dépôt ne modifie pas automatiquement les projets déjà équipés.
 
 ## Première mission
 
@@ -110,6 +122,8 @@ Utilise Équipe Web pour cette mission dans mon projet : [chemin].
 Objectif : [résultat observable].
 Commence par lire les consignes et le suivi existants et vérifier Git.
 Choisis seulement les rôles utiles et précise les contrôles prévus.
+Pour ce lot autorisé, applique la boucle de qualité : tests, revue, corrections et retests.
+Réutilise mes accords dans leur périmètre ; signale toute extension nécessaire.
 Ne pousse rien sur GitHub et ne déploie rien.
 ```
 
@@ -149,7 +163,7 @@ Commence par examiner les fichiers, leurs licences et la documentation actuelle 
 Préserve les neuf rôles, le suivi existant et les limites d’autorisation.
 Propose les fichiers de packaging et les tests nécessaires, sans installer de service,
 ajouter de télémétrie, modifier mes réglages ou publier le plugin implicitement.
-N’ajoute pas de dashboard. Signale les fonctionnalités non prises en charge.
+Signale les fonctionnalités non prises en charge.
 ```
 
 Ce parcours ne garantit pas la compatibilité avec tous les assistants. Tester séparément la découverte des instructions, les capacités des agents et les permissions effectives avant usage réel.
@@ -227,13 +241,14 @@ Les audits sont des workflows ciblés, pas une garantie de sécurité complète.
 ## Les méthodes ajoutées autour du pack
 
 - [Continuité et Obsidian](docs/obsidian-et-continuite.md) : suivi technique unique, fiches synthétiques, sources et accès locaux.
+- [Boucle de qualité du code](docs/boucle-qualite.md) : analyser, coder, tester, relire, corriger et retester.
 - [Briefs et transmissions](docs/briefs-et-transmissions.md) : objectifs, contrats, propriétaire des fichiers, preuves et retour d’intégration.
 - [Choix des modèles et Qwen](docs/modeles-et-qwen.md) : tâches adaptées, contexte limité et résultats contrôlés, sans réglage de compte embarqué.
 - [Références par rôle](docs/references-par-role.md) : quels standards et documents sélectionner avant un brief.
 - [Mode Goldfish](docs/goldfish.md) : revue indépendante avec contexte neuf lorsque cette capacité est disponible.
 - [Lead dev](complements/lead-dev/SKILL.md) : cadrage technique, découpage et intégration ; ce n’est pas un dixième profil permanent.
 
-Ces documents adaptent les compléments actuels du coffre à une distribution partageable. Ils ne copient pas les configurations privées. Le socle v29 est conservé avec les adaptations explicitement recensées dans [la provenance](docs/provenance.md), dont le retrait du dashboard demandé pour cette publication.
+Ces documents forment une méthode portable, à adapter aux projets et aux capacités du client. Les sources et les adaptations sont recensées dans [la provenance](docs/provenance.md).
 
 ## Obsidian est-il obligatoire ?
 
@@ -251,6 +266,6 @@ Les scripts et profils ne garantissent pas la disponibilité des modèles, l’e
 
 ## Sources et licences
 
-Équipe Web a été construit et affiné avec des assistants IA. Les sources EGM sont un composant tiers distinct dont la licence Apache-2.0 et les attributions sont conservées. Voir [LICENCES.md](LICENCES.md).
+Les sources EGM sont un composant tiers distinct dont la licence Apache-2.0 et les attributions sont conservées. Voir [LICENCES.md](LICENCES.md).
 
 Le dépôt public ne signifie pas que tous les composants partagent la même licence. Aucune licence générale nouvelle n’est attribuée aux fichiers personnels par cette publication.

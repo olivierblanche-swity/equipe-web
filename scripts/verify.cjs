@@ -13,7 +13,7 @@ for (const [relative, expected] of Object.entries(manifest.files)) {
   assert.ok(rel && !rel.startsWith('..' + path.sep) && rel !== '..' && !path.isAbsolute(rel), 'Chemin de manifeste invalide');
   assert.equal(sha(file), expected, 'Empreinte différente : ' + relative);
 }
-const pack = path.join(root, 'pack', 'assets', 'pack-v29');
+const pack = path.join(root, 'pack', 'assets', 'project-template');
 const inventory = JSON.parse(fs.readFileSync(path.join(root, 'pack', 'pack-integrity.json'), 'utf8'));
 for (const [relative, expected] of Object.entries(inventory)) {
   assert.equal(sha(path.join(pack, relative)), expected, 'Modèle différent : ' + relative);
@@ -23,4 +23,4 @@ assert.equal(fs.existsSync(path.join(root, 'pack', 'dashboard')), false);
 assert.equal(fs.existsSync(path.join(root, 'pack', 'hooks')), false);
 assert.equal(fs.existsSync(path.join(root, 'pack', 'skills', 'dashboard')), false);
 assert.equal(JSON.parse(fs.readFileSync(path.join(root, 'pack', 'user-profile.json'), 'utf8')).enabled, false);
-console.log('Empreintes conformes ; neuf profils ; profil exemple désactivé ; édition sans dashboard ni hooks.');
+console.log('Empreintes conformes ; neuf profils ; profil exemple désactivé.');

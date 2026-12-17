@@ -22,6 +22,6 @@ Si un faux positif est établi, proposer à l'utilisateur une procédure excepti
 
 Cette version ne change pas le filtre : son affinement automatique nécessite des exemples expurgés et des tests de non-régression de vrais secrets. L'exception documentaire ci-dessus n'autorise pas à copier une source applicative refusée sans la revue et l'accord de cette section.
 
-## Contrôle des destinations v29
+## Contrôle des destinations
 
 Avant chaque écriture, contrôler avec git check-ignore --no-index le chemin exact du document, de chaque copie before/after, de son manifeste éventuel et de tout temporaire utilisé. Vérifier aussi qu’aucun de ces chemins n’est déjà suivi. Un seul chemin sonde ignoré ne prouve pas l’exclusion des autres ; une réinclusion Git peut exposer une destination précise. Refus ou résultat incertain : ne pas copier, signaler le chemin sans contenu sensible et proposer la correction. Le coordinateur reste seul rédacteur explicite de SUIVI.md ; les spécialistes transmettent leurs faits.

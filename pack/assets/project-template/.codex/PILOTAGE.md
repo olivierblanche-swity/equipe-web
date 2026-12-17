@@ -64,3 +64,9 @@ Pour de simples constats, rendre chemins, scénarios, impacts et limites sans fa
 Conserver neuf profils. Si nécessaire, découper API/métier/données avec propriétaires et contrats, en collaboration avec base_de_donnees ; délégation selon TEMPORARY_AGENTS.md et capacités réelles. Aucun seuil arbitraire de modèles/routes ni profil ou concurrence supplémentaire implicite.
 
 Consigner seulement les métriques disponibles utiles dans SUIVI.md (outil/date/périmètre/limites). Aucun tableau de bord, dépendance, coût ou score inventé. historique.cjs reste limité à la sauvegarde/restauration des fichiers.
+
+<!-- boucle-qualite-20261217:start -->
+## Boucle de qualité du code
+
+Pour un lot autorisé avec ses corrections, appliquer BOUCLE_QUALITE.md : analyser, réaliser, tester, relire, arbitrer, corriger et retester. Les limites de cycles sont des points de diagnostic, pas des validations. Réutiliser les accords du lot dans leur portée réelle ; les nouvelles fonctionnalités, contrats, cibles ou effets ne sont pas inclus implicitement. Une autorisation limitée à un diff exact reste limitée à ce diff. La proposition courte des micro-changements reste utilisable quand aucun accord de réalisation ne couvre déjà l’action.
+<!-- boucle-qualite-20261217:end -->

@@ -1,12 +1,17 @@
-# Édition publique du pack v29 — 8 décembre 2026
+# Évolutions du pack
 
-Cette copie est dérivée du pack autonome issu du plugin 1.8.3, avec les compléments documentaires ultérieurs du coffre.
+## 17 décembre 2026
 
-- Neuf rôles et modèles de continuité, conception, réalisation, tests et revue.
-- Installateur par plan et application autorisée, préservation des personnalisations et exclusions Git vérifiées.
-- Procédures de coordination, compétences ciblées, audits PHP et répartition explicite entre PC.
-- Intégration documentaire d’Obsidian, choix des modèles, Qwen, Goldfish, briefs et lead dev.
-- Composant visuel et observation retirés de cette édition sur demande de l’auteur ; les ressources, hooks et tests correspondants ne sont pas livrés.
-- Empreintes du modèle recalculées pour cette variante.
+- Boucle analyse, code, tests, revue, correction et retest dans la procédure commune et les neuf rôles.
+- Critères de sortie, constats identifiés, preuves de retest et diagnostic en cas de stagnation.
+- Réutilisation des accords déjà couvrants ; séparation des écrivains et relecteurs avec accès adapté à l’autorisation d’origine.
+- Installation et mise à jour détaillées dans le README.
+- Dossier de modèles renommé `assets/project-template`, avec références et empreintes adaptées.
 
-Les détails de préparation sont dans [la provenance](../docs/provenance.md). Les contrôles réellement rejoués pour cette publication sont dans [VALIDATION.md](../VALIDATION.md). Les anciennes validations du plugin ne constituent pas les résultats de cette édition.
+## 8 décembre 2026
+
+- Distribution autonome de neuf rôles, consignes, modèles et utilitaires locaux.
+- Installation par plan et application autorisée, préservation des personnalisations et contrôle des exclusions Git.
+- Documentation portable des méthodes et conservation des licences des composants tiers.
+
+Les contrôles réellement exécutés et leurs limites sont dans [VALIDATION.md](../VALIDATION.md).

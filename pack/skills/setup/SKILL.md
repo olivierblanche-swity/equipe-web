@@ -3,7 +3,7 @@ name: setup
 description: "Préparer puis installer le pack personnel de neuf agents web dans un dépôt choisi, sans écraser les fichiers existants."
 ---
 
-Préparer l’installation du pack v29 dans le projet désigné. Lire le socle du modèle et [la migration](../../assets/pack-v29/.codex/MIGRATION.md) si des consignes ou une .codex existent déjà. Ne jamais prendre le cache du plugin comme projet cible.
+Préparer l’installation du pack dans le projet désigné. Lire le socle du modèle et [la migration](../../assets/project-template/.codex/MIGRATION.md) si des consignes ou une .codex existent déjà. Ne jamais prendre le cache du plugin comme projet cible.
 
 1. Identifier la racine réelle du dépôt et les consignes déjà applicables. Si aucune cible n’est connue, demander son chemin. Node 18+ et Git sont requis ; ne pas les installer ou initialiser Git implicitement.
 2. Lire [le guide de l’installateur](../../references/installation.md). Exécuter le mode plan du script livré avec --target, sans redirection dans le projet. Ce mode observe et affiche du JSON ; il n’écrit pas dans la cible.
@@ -14,7 +14,7 @@ Préparer l’installation du pack v29 dans le projet désigné. Lire le socle d
 
 ## Ressources et périmètre
 
-Les chemins ci-dessous sont relatifs à ce SKILL.md. Le modèle personnel est dans [le socle v29](../../assets/pack-v29/AGENTS.md). Les fichiers sous assets/ sont des modèles ; leur présence ne prouve ni leur installation, ni un accord reçu dans le projet courant. Ne pas modifier le cache du plugin. Les instructions du client et la demande actuelle restent applicables ; signaler les contradictions sans inventer une permission.
+Les chemins ci-dessous sont relatifs à ce SKILL.md. Le modèle personnel est dans [le socle](../../assets/project-template/AGENTS.md). Les fichiers sous assets/ sont des modèles ; leur présence ne prouve ni leur installation, ni un accord reçu dans le projet courant. Ne pas modifier le cache du plugin. Les instructions du client et la demande actuelle restent applicables ; signaler les contradictions sans inventer une permission.
 
 Le plugin ne fournit pas de capacité de sous-agent ou de sandbox supplémentaire. Vérifier les outils disponibles ; appliquer les rôles successivement si la délégation est indisponible ou non autorisée. Ne pas présenter cette exécution comme une équipe de sous-agents réellement lancés. L’installation du plugin ne prouve pas l’activation des profils TOML.
 

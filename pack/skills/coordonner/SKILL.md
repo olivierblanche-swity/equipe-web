@@ -11,13 +11,13 @@ Quand une expertise spécialisée améliore la mission, utiliser [expertise-web]
 
 N’activer que les rôles utiles. Le plugin ne fournit pas de capacité de sous-agent, sandbox ou transport supplémentaire. Vérifier les outils et l’autorisation de délégation ; sinon appliquer les rôles successivement sans inventer d’équipe lancée. Chaque brief contient tâche, contrats, fichiers attribués, compétences retenues et accords existants. Les spécialistes rendent leurs résultats ; seul le coordinateur consolide le suivi.
 
-Le [socle v29](../../assets/pack-v29/AGENTS.md) indique les procédures conditionnelles ; dans un projet équipé, utiliser ses versions locales. Les instructions du client et les choix utilisateur gardent leur priorité. Ne pas modifier le cache du plugin. Terminer par le résultat, les contrôles réellement exécutés, les limites et les points ouverts.
+Le [socle](../../assets/project-template/AGENTS.md) indique les procédures conditionnelles ; dans un projet équipé, utiliser ses versions locales. Les instructions du client et les choix utilisateur gardent leur priorité. Ne pas modifier le cache du plugin. Terminer par le résultat, les contrôles réellement exécutés, les limites et les points ouverts.
 Profil utilisateur : consulter [le guide unique](../../references/user-profile.md) si des références personnelles sont utiles.
 
 
 Pour une architecture ou une revue sans écriture, appliquer [les limites réelles des rôles en lecture seule](../../references/readonly-roles.md). Le coordinateur consigne lui-même les propositions de carte approuvées.
 
-Répartition centralisée : interroger scripts/route-skills.cjs pour le rôle et le besoin, ou consulter les lignes utiles de references/skill-routing.json. Lire la composition dans assets/pack-v29/.codex/agents/README.md. Résoudre ensuite chaque candidat dans le catalogue réel de la session avant de le transmettre ; le catalogue interne ne prouve pas son installation. Une compétence UI/UX ou de design appartient au frontend ; schémas et SQL à la base de données ; sécurité au relecteur ; tests au testeur. Ne pas modifier les neuf profils pour ajouter un skill.
+Répartition centralisée : interroger scripts/route-skills.cjs pour le rôle et le besoin, ou consulter les lignes utiles de references/skill-routing.json. Lire la composition dans assets/project-template/.codex/agents/README.md. Résoudre ensuite chaque candidat dans le catalogue réel de la session avant de le transmettre ; le catalogue interne ne prouve pas son installation. Une compétence UI/UX ou de design appartient au frontend ; schémas et SQL à la base de données ; sécurité au relecteur ; tests au testeur. Ne pas modifier les neuf profils pour ajouter un skill.
 
 
 <!-- project-continuity:start -->
@@ -39,4 +39,10 @@ Selon le projet et le besoin, consulter [la liaison Obsidian locale](../../refer
 
 ## Choix du modèle et économie de contexte
 
-Appliquer [la politique de choix par mission](../../assets/pack-v29/.codex/MODELS.md), ou MODELS.md dans le projet équipé. Le coordinateur choisit le modèle et l’effort avant lancement selon difficulté, risque et catalogue réel ; il passe les paramètres à l’outil. Limiter les rôles, lectures et briefs aux besoins de la mission ; escalade après diagnostic. Une consigne textuelle seule ne prouve pas un changement de moteur et aucun gain de consommation n’est garanti sans mesure. Si un ancien projet ne possède pas MODELS.md, consulter cette référence sans réinstaller ou remplacer son pack.
+Appliquer [la politique de choix par mission](../../assets/project-template/.codex/MODELS.md), ou MODELS.md dans le projet équipé. Le coordinateur choisit le modèle et l’effort avant lancement selon difficulté, risque et catalogue réel ; il passe les paramètres à l’outil. Limiter les rôles, lectures et briefs aux besoins de la mission ; escalade après diagnostic. Une consigne textuelle seule ne prouve pas un changement de moteur et aucun gain de consommation n’est garanti sans mesure. Si un ancien projet ne possède pas MODELS.md, consulter cette référence sans réinstaller ou remplacer son pack.
+
+<!-- boucle-qualite-20261217:start -->
+## Boucle de qualité du code
+
+Pour une réalisation autorisée, lire la procédure locale .codex/BOUCLE_QUALITE.md ; à défaut dans un ancien projet, consulter [la référence du pack](../../assets/project-template/.codex/BOUCLE_QUALITE.md) sans remplacer ses fichiers. Piloter les critères, tests, revue, constats, corrections et retests ; réutiliser les accords existants dans leur portée réelle. Trois cycles correctifs avant diagnostic, même défaut après deux corrections : diagnostic anticipé, limites adaptables au lot. Ne pas confondre cette procédure avec un pilote automatique, la boucle documentaire EGM ou une installation de hooks. Les projets déjà équipés nécessitent une adaptation ciblée explicitement demandée.
+<!-- boucle-qualite-20261217:end -->

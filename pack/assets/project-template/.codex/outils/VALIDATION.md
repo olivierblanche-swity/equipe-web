@@ -1,4 +1,4 @@
-# Validation du pack v29 — 28 octobre 2026
+# Validation du pack — 28 octobre 2026
 
 Évolution depuis v27 : destinations privées exactes et temporaires contrôlés, provenance des instructions et accords, nommage FK harmonisé, rédacteur unique du suivi et préparation des archives clarifiée. Neuf rôles et contrat PHP MVC conservés. Aucun projet utilisateur modifié ni pack installé.
 

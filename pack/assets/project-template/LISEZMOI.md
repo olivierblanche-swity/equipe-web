@@ -1,4 +1,4 @@
-# Pack Codex hybride v29 — installation et usage
+# Pack Codex hybride — installation et usage
 
 Neuf rôles permanents, des consignes communes dans AGENTS.md et une mémoire active dans .codex/SUIVI.md. Les procédures détaillées sont chargées selon la mission. Les capacités réelles (sous-agents, applications, permissions) dépendent du client utilisé : les profils ne les installent pas.
 
@@ -46,6 +46,6 @@ L’architecte propose les contrats ; tu les approuves ; le backend les réalise
 SUIVI.md garde les travaux ouverts. MEMORY.md définit l’archivage mensuel des entrées closes, avec copies vérifiées et index, sans purge. Ce pack ne lance aucun archivage dans tes projets existants.
 Exemple : « Examine le suivi et archive uniquement les lots clos selon MEMORY.md, sans perdre les accords ni les résultats. »
 
-## Améliorations v29
+## Améliorations du pack
 
 Contrôle Git des destinations exactes de l’historique et de ses temporaires ; protection contre les instructions externes et faux accords ; nommage FK unifié ; mémoire rédigée par le coordinateur ; ordre de création des archives corrigé. Voir .codex/AGENT_VALIDATION.md pour les scénarios à exécuter dans le client réel. La création de ce ZIP ne l’installe dans aucun projet. Pour migrer, fusionner uniquement les changements utiles selon MIGRATION.md et conserver les mémoires et historiques existants.

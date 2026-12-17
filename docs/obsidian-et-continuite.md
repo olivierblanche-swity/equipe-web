@@ -26,4 +26,4 @@ node pack/scripts/obsidian-project.cjs --project CHEMIN_ABSOLU_DU_PROJET --topic
 
 Un résultat résolu fournit des chemins et métadonnées ; lire ensuite les notes utiles. Sans registre valable ou si la machine ne correspond pas, poursuivre avec les fichiers du projet sans inventer un accès au coffre. Ce lecteur n’effectue aucune synchronisation.
 
-Les routeurs de la bibliothèque privée de l’auteur ne sont pas embarqués : ils dépendent de son catalogue et de ressources non distribuées. Chaque utilisateur peut garder ses propres index et outils existants.
+Les index et outils de recherche dépendent du coffre choisi. Chaque utilisateur conserve ses propres références et vérifie leur accessibilité avant de les transmettre aux agents.

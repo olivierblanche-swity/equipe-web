@@ -1,6 +1,6 @@
 # Sauvegarde et restauration des fichiers
 
-## Renforcement v29
+## Renforcement des protections
 
 L’outil vérifie l’exclusion Git de SUIVI.md, du verrou et de chaque destination exacte de manifeste, copie et temporaire avant son écriture. Une réinclusion ciblée provoque un refus, même si la sonde générale reste ignorée. La procédure documentaire manuelle applique les mêmes contrôles à ses propres destinations selon PRIVATE_DOCUMENTS.md. Ce contrôle ne bloque pas une modification concurrente des règles Git par un autre processus ; l’usage reste local et séquentiel.
 

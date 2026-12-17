@@ -1,9 +1,9 @@
 ---
 name: migrer
-description: "Préparer la fusion du pack v29 avec une installation existante, en préservant mémoires, décisions, profils personnalisés et historiques."
+description: "Préparer la fusion du pack avec une installation existante, en préservant mémoires, décisions, profils personnalisés et historiques."
 ---
 
-Lire [MIGRATION.md](../../assets/pack-v29/.codex/MIGRATION.md), puis la procédure de migration réellement installée et les consignes de la cible. Utiliser l’installateur en mode plan uniquement pour inventorier SAME/ADD/CONFLICT. Il ne fait pas de fusion et refuse les conflits.
+Lire [MIGRATION.md](../../assets/project-template/.codex/MIGRATION.md), puis la procédure de migration réellement installée et les consignes de la cible. Utiliser l’installateur en mode plan uniquement pour inventorier SAME/ADD/CONFLICT. Il ne fait pas de fusion et refuse les conflits.
 
 Comparer chaque fichier concerné au modèle livré. Conserver les décisions, modèles renseignés (PROJET, SUIVI, CARTE, DESIGN, DECISIONS), schémas et références propres au projet. Fusionner les améliorations de consignes dans leurs sections pertinentes ; ne pas remplacer un profil personnalisé par défaut. Préserver toutes les archives, manifestes, copies et références d’accord ; ne pas réécrire les racines enregistrées.
 
@@ -13,7 +13,7 @@ Ne pas résoudre automatiquement un verrou ou une opération PREPARING/PREPARED.
 
 ## Ressources et périmètre
 
-Les chemins ci-dessous sont relatifs à ce SKILL.md. Le modèle personnel est dans [le socle v29](../../assets/pack-v29/AGENTS.md). Les fichiers sous assets/ sont des modèles ; leur présence ne prouve ni leur installation, ni un accord reçu dans le projet courant. Ne pas modifier le cache du plugin. Les instructions du client et la demande actuelle restent applicables ; signaler les contradictions sans inventer une permission.
+Les chemins ci-dessous sont relatifs à ce SKILL.md. Le modèle personnel est dans [le socle](../../assets/project-template/AGENTS.md). Les fichiers sous assets/ sont des modèles ; leur présence ne prouve ni leur installation, ni un accord reçu dans le projet courant. Ne pas modifier le cache du plugin. Les instructions du client et la demande actuelle restent applicables ; signaler les contradictions sans inventer une permission.
 
 Le plugin ne fournit pas de capacité de sous-agent ou de sandbox supplémentaire. Vérifier les outils disponibles ; appliquer les rôles successivement si la délégation est indisponible ou non autorisée. Ne pas présenter cette exécution comme une équipe de sous-agents réellement lancés. L’installation du plugin ne prouve pas l’activation des profils TOML.
 

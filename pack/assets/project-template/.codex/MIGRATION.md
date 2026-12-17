@@ -1,8 +1,8 @@
 # Migration d'un pack existant vers l'hybride v15
 
-## Complément v29
+## Complément de migration
 
-Les règles historiques ci-dessous restent utiles pour les anciennes versions. Pour v27 → v29, fusionner AGENTS.md, agents/outillage.toml, outils/historique.cjs, ses tests et outils/README.md, PRIVATE_DOCUMENTS.md, FILE_CATALOG.md, LISEZMOI.md et la validation. Ajouter AGENT_VALIDATION.md. Préserver tous les modèles déjà renseignés, décisions, références personnelles et historiques ; ne pas remplacer globalement .codex.
+Les règles historiques ci-dessous restent utiles pour les anciennes versions. Pour une ancienne version vers cette édition, fusionner AGENTS.md, agents/outillage.toml, outils/historique.cjs, ses tests et outils/README.md, PRIVATE_DOCUMENTS.md, FILE_CATALOG.md, LISEZMOI.md et la validation. Ajouter AGENT_VALIDATION.md. Préserver tous les modèles déjà renseignés, décisions, références personnelles et historiques ; ne pas remplacer globalement .codex.
 
 Le format de manifeste reste version 1 et les anciens rôles restent reconnus. Le nouveau contrôle peut refuser une installation aux exclusions partielles jusque-là acceptée : corriger les exclusions uniquement après diagnostic et accord, sans retirer la protection. Les scénarios de comportement sont à exécuter dans le client cible ; leur présence ne vaut pas succès.
 

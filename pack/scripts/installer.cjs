@@ -2,7 +2,7 @@
 'use strict';
 // Node 18+, Git existant. Aucun paquet, réseau, git init, commit ou modification de configuration globale.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-const PLUGIN=path.resolve(__dirname,'..'),PACK=path.join(PLUGIN,'assets/pack-v29');
+const PLUGIN=path.resolve(__dirname,'..'),PACK=path.join(PLUGIN,'assets/project-template');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 function fail(message){throw Error(message);}
 function key(p){return process.platform==='win32'?p.toLowerCase():p;}
@@ -104,7 +104,7 @@ function plan(input){
     if(extra.length)blockers.push({kind:'EXTRA_PROFILES_REVIEW',paths:extra.map(n=>'.codex/agents/'+n)});
   }
   const ignore=ordinary(path.join(target,'.gitignore'));
-  const result={schema:'equipe-web.install-plan.v1',pluginVersion:'1.1.2',packVersion:29,target,payloadDigest:model.digest,gitignoreBefore:ignore===null?null:sha(ignore),files,blockers,ignoreSuggestion:missing.length?'Ajouter ou fusionner /.codex/ et /AGENTS.md sans écraser le .gitignore existant ; vérifier les réinclusions.':null};
+  const result={schema:'equipe-web.install-plan.v1',pluginVersion:'1.1.2',target,payloadDigest:model.digest,gitignoreBefore:ignore===null?null:sha(ignore),files,blockers,ignoreSuggestion:missing.length?'Ajouter ou fusionner /.codex/ et /AGENTS.md sans écraser le .gitignore existant ; vérifier les réinclusions.':null};
   return {...result,token:sha(JSON.stringify(result)),ready:blockers.length===0};
 }
 /** Ajoute les seuls fichiers absents, après comparaison complète du plan et contrôle des exclusions. */

@@ -1,26 +1,19 @@
-# Provenance de cette édition
+# Sources et adaptations
 
-Préparation le 8 décembre 2026 à partir d’Équipe Web conservée dans le coffre Obsidian et son espace de ressources techniques voisin. Les sources de travail d’origine n’ont pas été modifiées.
+Équipe Web regroupe des consignes de rôles, modèles de projet, procédures et utilitaires locaux. Les modèles se trouvent dans `pack/assets/project-template` ; les schémas de fichiers conservent leurs identifiants propres pour la compatibilité des outils.
 
-## Versions à distinguer
+## Composants conservés
 
-- **v29** : version du pack de modèles et des neuf rôles.
-- **1.8.3** : version historique du plugin à l’origine du pack autonome.
-- **1.0** : version documentaire de sa migration autonome de novembre 2026.
-- **Édition publique sans dashboard, décembre 2026** : cette copie partageable et ses adaptations.
+- Neuf rôles, procédures de continuité, conception, réalisation, tests et revue.
+- Installateur par plan et application autorisée ; empreintes dans `pack/pack-integrity.json`.
+- Méthodes portables de briefs, références par rôle, Obsidian, choix de modèles et Goldfish.
+- Compléments `lead-dev` et `project-continuity`, utilisables selon le besoin.
+- EGM 0.1.1 : sources, licence Apache-2.0 et attributions conservées ; son manifeste décrit sa distribution d’origine. Le manifeste racine décrit cette édition.
 
-Les méthodes ajoutées ensuite dans le coffre restent des compléments du socle, pas une réécriture silencieuse des neuf rôles.
+## Mise à jour du 17 décembre 2026
 
-## Adaptations pour le partage
+La boucle de qualité du code relie les neuf rôles : critères de sortie, tests, revue, constats, correction, retest et diagnostic en cas de stagnation. Elle réutilise les accords couvrant le lot, sans étendre les patchs exacts ni les actions sensibles. Les sources externes et les choix locaux de limites sont détaillés dans [la procédure](../pack/assets/project-template/.codex/BOUCLE_QUALITE.md).
 
-- Retrait complet du dashboard, de son skill, de ses hooks, ressources, tests spécifiques et renvois opérationnels, à la demande de l’auteur.
-- Conservation du socle, des procédures, de l’installateur et des utilitaires sans installation de service.
-- Recalcul de `pack/pack-integrity.json` après adaptation des modèles, puis tests de l’installateur sur cette variante. Ces empreintes ne sont pas une signature d’éditeur.
-- Documentation portable des méthodes récentes : briefs, références par rôle, Obsidian, choix de modèles, Qwen et Goldfish.
-- Inclusion des skills locaux lead-dev et project-continuity ; ils restent optionnels et ne créent aucun rôle permanent supplémentaire.
-- Conservation d’EGM 0.1.1, de sa licence et de ses attributions dans son propre dossier, sans installation implicite du plugin.
-- Métadonnée d’enregistrement `egm/plugin.json` retirée : les sources EGM sont des références, pas un plugin prêt à installer. Le manifeste EGM conservé reste un inventaire de sa distribution d’origine ; utiliser le manifeste racine pour vérifier cette copie.
-- Anciens scripts post-installation et mise à jour du plugin, et leur suite spécifique, exclus. Le dépôt fournit des dossiers et fichiers ; la construction d’un plugin par l’utilisateur est une option séparée, pas un artefact livré.
-- Exclusion des index privés du coffre et des routeurs dépendants de cette bibliothèque, profils actifs, configurations de machine et archives personnelles.
+Un essai local avec sous-agents est décrit dans [les vérifications](../VALIDATION.md), avec ses limites. Le nom du dossier de modèles est stable et indépendant d’un numéro d’édition ; l’historique Git existant n’est pas réécrit.
 
-Le manifeste racine décrit cette édition publique. Celui du modèle décrit les fichiers installables. Le manifeste EGM conservé décrit sa distribution d’origine.
+Les documents sont portables ; aucun coffre, configuration, identité ou historique de projet privé n’est nécessaire à leur usage. Voir [LICENCES.md](../LICENCES.md) pour les composants tiers ; aucune nouvelle licence générale n’est attribuée par cette mise à jour.

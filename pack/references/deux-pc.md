@@ -3,7 +3,7 @@
 ## Activation et portée
 
 Exemple : « Pour cette mission, tu coordonnes ici et tu confies le back à PC-SECONDAIRE. »
-Ce choix concerne cette mission de ce dépôt uniquement. Aucun service Windows, tâche planifiée, port réseau ou changement de pare-feu n'est installé. Le pack projet v29 et les profils personnalisés restent inchangés. Le skill est fourni par le plugin, il fonctionne sans migrer les projets existants.
+Ce choix concerne cette mission de ce dépôt uniquement. Aucun service Windows, tâche planifiée, port réseau ou changement de pare-feu n'est installé. Le pack projet et les profils personnalisés restent inchangés. Le skill est fourni par le plugin, il fonctionne sans migrer les projets existants.
 
 ## Transport principal : chats Codex
 

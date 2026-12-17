@@ -11,3 +11,7 @@ Ce mode reprend la procédure du coffre : préparer un examen ciblé avec une pe
 Sans possibilité de contexte neuf, signaler que cette revue indépendante n’a pas pu être réalisée. Une auto-relecture ne doit pas prendre son nom. Les fichiers d’instructions peuvent encore être hérités ; un contexte conversationnel neuf n’est pas une sandbox de fichiers.
 
 Les sources [EGM](../egm/README.md), leurs personas et la [licence Apache-2.0](../egm/LICENSE) sont conservées ensemble. Elles ne sont ni installées comme plugin ni exécutées par la simple lecture de ce dépôt.
+
+## Lien avec la boucle de code
+
+La [boucle de qualité](boucle-qualite.md) organise code, tests, revue et corrections. Goldfish reste une revue indépendante à contexte neuf lorsqu’il est demandé ; ses restrictions propres sont conservées et les exécutions reviennent au testeur. Une boucle documentaire EGM ne remplace pas les tests du code.
